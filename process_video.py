@@ -88,7 +88,7 @@ def run_cmd(cmd, capture=False):
 
 def get_video_title(youtube_url: str, cookies_file: Path | None) -> str:
     """Fetch the video title using yt-dlp without downloading the video."""
-    cmd = ["yt-dlp", "--no-playlist", "--get-title"]
+    cmd = ["yt-dlp", "--no-playlist", "--skip-download", "--remote-components", "ejs:github","--get-title"]
     if cookies_file:
         cmd.extend(["--cookies", str(cookies_file)])
     cmd.append(youtube_url)
@@ -107,6 +107,7 @@ def download_video_and_subs(
     cmd = [
         "yt-dlp",
         "--no-playlist",
+        "--remote-components", "ejs:github",
         "-f",
         "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[height<=1080]",
         "--merge-output-format",
