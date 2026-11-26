@@ -29,6 +29,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
 
+      - name: Setup Deno (required by yt-dlp)
+        uses: denoland/setup-deno@v2
+
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
