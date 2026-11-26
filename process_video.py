@@ -686,7 +686,7 @@ def main() -> int:
         print("Error: YouTube URL must be provided as an argument or YOUTUBE_URL env var.", file=sys.stderr)
         return 1
 
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    api_key = os.environ.get("LLM_API_KEY", "").strip()
     if not api_key:
         print("Error: GEMINI_API_KEY environment variable is not set.", file=sys.stderr)
         return 1
