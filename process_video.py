@@ -283,35 +283,48 @@ def write_raw_markdown(
     return content
 
 
-def generate_study_notes(raw_markdown: str, api_key: str) -> str:
-    """Use Gemini API to rewrite raw transcript + screenshots into study notes."""
-    client = genai.Client(api_key=api_key)
-    prompt = (
-        "You are an expert educator and trading/technical study-note writer.\n"
-        "Rewrite the following raw video transcript into clean, well-structured, "
-        "comprehensive Markdown study notes.\n\n"
-        "STRICT REQUIREMENTS:\n"
-        "1. Keep EVERY screenshot Markdown image link (`![...](screenshots/...)`) "
-        "completely intact with its exact path, placed immediately above or alongside "
-        "the section/concept it illustrates.\n"
-        "2. Do NOT invent, modify, or drop any screenshot paths.\n"
-        "3. Organize the notes with clear `#` / `##` / `###` headings, concise bullet "
-        "points, key definitions, step-by-step concepts, and a brief Key Takeaways "
-        "summary at the end.\n"
-        "4. Fix auto-caption transcription errors where obvious from context, and remove "
-        "filler words while preserving all technical details and timestamps where helpful.\n\n"
-        "RAW TRANSCRIPT:\n\n"
-        f"{raw_markdown}"
-    )
+import os
+import time
+from openai import OpenAI
 
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=prompt,
+def generate_study_notes(raw_markdown: str, api_key: str) -> str:
+    client = OpenAI(
+        api_key=api_key.strip(),
+        base_url=os.getenv("LLM_BASE_URL", "https://router.bynara.id/v1"),
     )
-    notes_text = (response.text or "").strip()
-    if not notes_text:
-        raise RuntimeError("Gemini API returned an empty response.")
-    return notes_text + "\n"
+    model_name = os.getenv("LLM_MODEL", "agnes-2.5-flash")
+
+    sections = raw_markdown.split("\n## ")
+    header = sections[0]
+    blocks = ["## " + s for s in sections[1:]] if len(sections) > 1 else [raw_markdown]
+
+    chunk_size = 25
+    polished_parts = []
+
+    for i in range(0, len(blocks), chunk_size):
+        chunk = "\n".join(blocks[i:i + chunk_size])
+        prompt = (
+            "Rewrite these raw stock market video captions into clean, structured study notes "
+            "with clear headings, bullet points, and bolded trading terms. "
+            "CRITICAL: Keep every markdown image link ![...](...) completely unchanged in its matching section.\n\n"
+            + chunk
+        )
+        for attempt in range(3):
+            try:
+                response = client.chat.completions.create(
+                    model=model_name,
+                    messages=[{"role": "user", "content": prompt}],
+                )
+                polished_parts.append(response.choices[0].message.content)
+                time.sleep(15)  # Prevents 429 rate limits on free tiers
+                break
+            except Exception as e:
+                print(f"LLM ERROR (chunk {i // chunk_size + 1}, attempt {attempt + 1}): {e}")
+                if attempt == 2:
+                    raise
+                time.sleep(20)
+
+    return header + "\n\n" + "\n\n".join(polished_parts)
 
 
 def inline_markdown_to_html(text: str) -> str:
