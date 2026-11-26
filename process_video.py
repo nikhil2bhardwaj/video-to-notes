@@ -19,7 +19,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import imagehash
-from google import genai
+from openai import OpenAI
 from PIL import Image
 
 FRAME_OFFSET_SECONDS = 1.5
@@ -686,10 +686,9 @@ def main() -> int:
         print("Error: YouTube URL must be provided as an argument or YOUTUBE_URL env var.", file=sys.stderr)
         return 1
 
-    api_key = os.environ.get("LLM_API_KEY", "").strip()
+    api_key = os.getenv("LLM_API_KEY")
     if not api_key:
-        print("Error: GEMINI_API_KEY environment variable is not set.", file=sys.stderr)
-        return 1
+        raise RuntimeError("Missing LLM_API_KEY environment variable")
 
     cookies_env = os.environ.get("YOUTUBE_COOKIES", "").strip()
 
