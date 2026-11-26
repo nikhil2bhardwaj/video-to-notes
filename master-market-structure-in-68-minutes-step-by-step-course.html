@@ -1,0 +1,2077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master Market Structure in 68 Minutes (Step-by-Step Course)</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-alt: #162032;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: #334155;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 1.5rem;
+}
+nav {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover { text-decoration: underline; }
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.5rem 4rem;
+}
+h1, h2, h3, h4 {
+  color: #f8fafc;
+  line-height: 1.3;
+  margin-top: 2rem;
+}
+h1 { font-size: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+h3 { font-size: 1.2rem; color: var(--accent); }
+a { color: var(--accent); }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.35rem 0; }
+hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+figure {
+  margin: 1.5rem 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td {
+  padding: 0.7rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+th {
+  background: var(--surface-alt);
+  color: #f8fafc;
+  font-weight: 600;
+}
+code {
+  background: var(--surface);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+pre {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+blockquote {
+  margin: 1.25rem 0;
+  padding: 0.6rem 1rem;
+  border-left: 4px solid var(--accent);
+  background: var(--surface);
+  border-radius: 0 6px 6px 0;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+.card h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+  color: var(--accent);
+  border: none;
+  padding: 0;
+}
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">All Notes</a> <a href="master-market-structure-in-68-minutes-step-by-step-course.html">Master Market Structure in 68 Minutes (Step-by-Step Course)</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Master Market Structure in 68 Minutes (Step-by-Step Course)</h1>
+<p>Source: https://www.youtube.com/watch?v=ygleB1CLhUE</p>
+<h2>Why Market Structure Matters</h2>
+<ul>
+<li>Mastering market structure is one of the highest-impact improvements you can make to your technical analysis.</li>
+<li>Trading <strong>with the trend</strong> → profitable. Trading <strong>against the trend</strong> → consistently stopped out.</li>
+<li>Common failure modes when ignoring structure: catching falling knives, fighting the market, and getting run over by a directional move.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Trade only in the direction of the dominant trend. Exit or reverse only when price structure explicitly signals a change.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0001_00-00-03.png" alt="Screenshot at 00:02" loading="lazy"><figcaption>Screenshot at 00:02</figcaption></figure>
+<hr>
+<h2>The Three Market Phases</h2>
+<p>Markets cycle through three distinct structural phases. Identifying which phase is active determines your entire set of tradable actions.</p>
+<table><thead><tr>
+<th>Phase</th>
+<th>Price Behaviour</th>
+<th>Your Action</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Uptrend</strong></td>
+<td>Higher highs + higher lows; price moves up</td>
+<td><strong>Buy</strong> (long only)</td>
+</tr>
+<tr>
+<td><strong>Downtrend</strong></td>
+<td>Lower highs + lower lows; price moves down</td>
+<td><strong>Sell</strong> (short only)</td>
+</tr>
+<tr>
+<td><strong>Consolidation</strong></td>
+<td>Sideways; no net directional progress</td>
+<td><strong>Sit out / find another market</strong></td>
+</tr>
+</tbody></table>
+<h3>Uptrend</h3>
+<p>A phase in which price is moving <strong>up</strong>, producing a sequence of higher highs and higher lows.</p>
+<h3>Downtrend</h3>
+<p>A phase in which price is moving <strong>down</strong>, producing a sequence of lower highs and lower lows.</p>
+<h3>Consolidation</h3>
+<p>Price moves <strong>sideways</strong>—averaged over the period, there is no net movement to the upside or the downside. Because there is no clear directional bias, these phases offer no reliable edge.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0003_00-00-32.png" alt="Screenshot at 00:31" loading="lazy"><figcaption>Screenshot at 00:31</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0004_00-00-40.png" alt="Screenshot at 00:38" loading="lazy"><figcaption>Screenshot at 00:38</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0005_00-00-50.png" alt="Screenshot at 00:48" loading="lazy"><figcaption>Screenshot at 00:48</figcaption></figure>
+<hr>
+<h2>Trading Rules by Phase</h2>
+<ol>
+<li><strong>Uptrend → Buy.</strong> Stay long for the duration of the trend. Do <strong>not</strong> sell into an active uptrend.</li>
+<li><strong>Downtrend → Sell.</strong> Stay short for the duration of the downtrend. Do <strong>not</strong> buy into an active downtrend.</li>
+<li><strong>Consolidation → Avoid.</strong> No clear directional bias means no clear edge. Either sit flat or look for a market that <em>is</em> trending.</li>
+</ol>
+<h3>Phase Transition</h3>
+<ul>
+<li>While in an uptrend, hold longs until price structure begins to show <strong>reversal signals</strong> (e.g., a lower high forming).</li>
+<li>Once those signals appear, <strong>stop buying</strong> and switch to selling (short) if a downtrend confirms.</li>
+<li>The same logic applies in reverse for the downtrend → consolidation → uptrend cycle.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> You change direction only when the market <em>shows</em> you a new phase. Do not anticipate the reversal; react to structure.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0008_00-00-58.png" alt="Screenshot at 00:56" loading="lazy"><figcaption>Screenshot at 00:56</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0009_00-01-15.png" alt="Screenshot at 01:13" loading="lazy"><figcaption>Screenshot at 01:13</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0011_00-01-25.png" alt="Screenshot at 01:23" loading="lazy"><figcaption>Screenshot at 01:23</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0013_00-01-33.png" alt="Screenshot at 01:31" loading="lazy"><figcaption>Screenshot at 01:31</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0014_00-01-39.png" alt="Screenshot at 01:37" loading="lazy"><figcaption>Screenshot at 01:37</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0015_00-01-42.png" alt="Screenshot at 01:41" loading="lazy"><figcaption>Screenshot at 01:41</figcaption></figure>
+<hr>
+<h2>Identifying Trend Direction</h2>
+<h3>Why Not Use Trend Lines</h3>
+<p>Trend lines are a <strong>subjective, arbitrary line</strong> drawn on a chart. Common pitfalls:</p>
+<ul>
+<li>A trend-line &quot;break&quot; often triggers a sell signal, yet price simply <strong>continues higher</strong> (a false break).</li>
+<li>Because the line is drawn by hand, two traders can draw it differently, leading to contradictory signals.</li>
+<li>Trend lines do not reflect <strong>actual price action</strong>; they are a visual overlay that lags real structure.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0017_00-01-57.png" alt="Screenshot at 01:55" loading="lazy"><figcaption>Screenshot at 01:55</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0019_00-02-12.png" alt="Screenshot at 02:06" loading="lazy"><figcaption>Screenshot at 02:06</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0020_00-02-24.png" alt="Screenshot at 02:17" loading="lazy"><figcaption>Screenshot at 02:17</figcaption></figure>
+<h3>Using Price Structure (Highs &amp; Lows)</h3>
+<p>Instead of drawn lines, read the <strong>raw price action</strong>:</p>
+<ul>
+<li>Look at the sequence of <strong>swing highs</strong> and <strong>swing lows</strong>.</li>
+<li><strong>Higher highs + higher lows</strong> → Uptrend confirmed.</li>
+<li><strong>Lower highs + lower lows</strong> → Downtrend confirmed.</li>
+<li><strong>Overlapping ranges, no progression</strong> → Consolidation confirmed.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> The most reliable trend identification comes from the actual highs and lows of price—<em>not</em> from any drawn line. Structure is objective; trend lines are not.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0021_00-02-35.png" alt="Screenshot at 02:33" loading="lazy"><figcaption>Screenshot at 02:33</figcaption></figure>
+<h2>High and Low Structure – Reading Market Direction</h2>
+<p>High and low structure is the primary price-action tool for determining which way the market is heading. By comparing successive swing highs and swing lows, you classify the current regime as an <strong>uptrend</strong>, <strong>downtrend</strong>, or a <strong>trend break in progress</strong>.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0022_00-02-48.png" alt="Screenshot at 02:46" loading="lazy"><figcaption>Screenshot at 02:46</figcaption></figure>
+<h3>Uptrend: Higher Highs + Higher Lows</h3>
+<table><thead><tr>
+<th>Label</th>
+<th>Definition</th>
+<th>Role in Trend</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>HH (Higher High)</strong></td>
+<td>A swing high that is above the previous swing high</td>
+<td>Drives price into new upside territory; the source of profitable long moves</td>
+</tr>
+<tr>
+<td><strong>HL (Higher Low)</strong></td>
+<td>A swing low that is above the previous swing low</td>
+<td>Protects the <em>integrity</em> of the uptrend; if HLs stop forming, the uptrend is at risk</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0023_00-03-13.png" alt="Screenshot at 03:11" loading="lazy"><figcaption>Screenshot at 03:11</figcaption></figure>
+<ul>
+<li><strong>Higher highs</strong> show the market is continually extending to the upside.</li>
+<li><strong>Higher lows</strong> confirm that pullbacks are shallower, preserving the upward bias.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> As long as the market keeps printing higher lows, the uptrend is considered intact and should be expected to continue moving higher.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0024_00-03-43.png" alt="Screenshot at 03:41" loading="lazy"><figcaption>Screenshot at 03:41</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0025_00-03-45.png" alt="Screenshot at 03:43" loading="lazy"><figcaption>Screenshot at 03:43</figcaption></figure>
+<p><strong>Trading application:</strong> The goal is to <strong>buy around higher-low points</strong> to capture the larger upside moves that HHs represent. Higher lows act as your entry zone; the next HH acts as your target.</p>
+<h3>Downtrend: Lower Low + Lower High</h3>
+<p>When price pushes <strong>below</strong> the most recent higher low, a <strong>lower low (LL)</strong> is printed, meaning the new low is <em>lower</em> than the previous one.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0026_00-04-08.png" alt="Screenshot at 04:06" loading="lazy"><figcaption>Screenshot at 04:06</figcaption></figure>
+<ul>
+<li>This breaks the uptrend&#x27;s integrity: the market is now demonstrating willingness to trade below prior support lows.</li>
+<li>A lower low is the signal that a <strong>downtrend</strong> is beginning.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0027_00-04-22.png" alt="Screenshot at 04:21" loading="lazy"><figcaption>Screenshot at 04:21</figcaption></figure>
+<p>The lower low is typically followed by a <strong>lower high (LH)</strong> – a swing high that is below the previous swing high.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0028_00-04-42.png" alt="Screenshot at 04:41" loading="lazy"><figcaption>Screenshot at 04:41</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0029_00-04-57.png" alt="Screenshot at 04:55" loading="lazy"><figcaption>Screenshot at 04:55</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> Once a lower low and subsequent lower high form, the narrative shifts from &quot;buy the pullback&quot; to <strong>sell the pullback / retracement</strong> around the next lower high. You expect a series of lower highs and lower lows to carry price downward.</p></blockquote>
+<h3>Trend Break – Step-by-Step Identification</h3>
+<ol>
+<li><strong>Uptrend intact</strong> – Price makes a series of HHs and HLs.</li>
+<li><strong>Price breaks below the most recent HL</strong> → a new low is printed.</li>
+<li>That new low is <em>lower</em> than the prior HL → <strong>Lower Low confirmed</strong>. Uptrend integrity is broken.</li>
+<li>Price rallies but fails to reach the prior high → <strong>Lower High confirmed</strong>. Downtrend structure is now established.</li>
+<li><strong>Trade the new narrative:</strong> look to sell into the next pullback/retracement at the LH, targeting the next LL.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0030_00-05-11.png" alt="Screenshot at 05:09" loading="lazy"><figcaption>Screenshot at 05:09</figcaption></figure>
+<h3>Summary at a Glance</h3>
+<table><thead><tr>
+<th>Phase</th>
+<th>Structure Pattern</th>
+<th>Trader&#x27;s Bias</th>
+</tr></thead><tbody>
+<tr>
+<td>Uptrend</td>
+<td>HH + HL</td>
+<td>Buy at HL, target next HH</td>
+</tr>
+<tr>
+<td>Uptrend → Break</td>
+<td>HL is broken, LL forms</td>
+<td>Stand aside; integrity lost</td>
+</tr>
+<tr>
+<td>Downtrend</td>
+<td>LL + LH</td>
+<td>Sell at LH, target next LL</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0031_00-05-26.png" alt="Screenshot at 05:25" loading="lazy"><figcaption>Screenshot at 05:25</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> This high-low framework works on <strong>all markets and all time frames</strong>. The next section applies it to a live chart (EUR/CHF) to lock in the concepts.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0032_00-05-30.png" alt="Screenshot at 05:29" loading="lazy"><figcaption>Screenshot at 05:29</figcaption></figure>
+<h2>Identifying the Trend Window</h2>
+<p>Before plotting any structure, first identify the three key reference points that define the movement you are analysing:</p>
+<ul>
+<li><strong>Swing High</strong> – the highest point of the entire price movement under review.</li>
+<li><strong>Swing Low</strong> – the lowest point of the entire movement.</li>
+<li><strong>Current Swing High</strong> – the most recent high where price currently sits.</li>
+</ul>
+<p>The trending direction is then determined <strong>between</strong> these three levels.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0033_00-05-43.png" alt="Screenshot at 05:41" loading="lazy"><figcaption>Screenshot at 05:41</figcaption></figure>
+<h3>Plotting the Trend with the Path Tool</h3>
+<ul>
+<li>Use the <strong>path tool</strong> to draw the trend line from the identified high down to the identified low.</li>
+<li>As you plot, label each swing point (highs and lows) in sequence.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0034_00-05-59.png" alt="Screenshot at 05:57" loading="lazy"><figcaption>Screenshot at 05:57</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0035_00-06-01.png" alt="Screenshot at 05:59" loading="lazy"><figcaption>Screenshot at 05:59</figcaption></figure>
+<h2>Consolidation vs. Trend Change</h2>
+<p>A critical distinction when reading structure:</p>
+<blockquote><p><strong>Key Rule:</strong> A pullback phase is <strong>consolidation</strong> (not a trend reversal) if the low it prints does <strong>not</strong> break beneath the previous higher low. The trend is only validated as changed once a <strong>lower low</strong> (or <strong>higher high</strong>) forms.</p></blockquote>
+<ul>
+<li>In the example, price moved up and then pulled back down.</li>
+<li>The low printed during that pullback was <strong>above</strong> the earlier higher low → still within consolidation.</li>
+<li>No structural break occurred, so the prevailing trend remained intact.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0036_00-06-20.png" alt="Screenshot at 06:18" loading="lazy"><figcaption>Screenshot at 06:18</figcaption></figure>
+<h2>Recognising a Downtrend Phase</h2>
+<p>Once price <strong>does</strong> break structure:</p>
+<ol>
+<li>A push down creates a <strong>lower low</strong> → confirms the start of a downtrend.</li>
+<li>Price rebounds and prints a high that is <strong>lower</strong> than the previous high → a <strong>lower high</strong>.</li>
+<li>Another sharp drop creates yet another <strong>lower low</strong>.</li>
+</ol>
+<p>Each successive high and low is lower than the one before it.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0037_00-06-45.png" alt="Screenshot at 06:43" loading="lazy"><figcaption>Screenshot at 06:43</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0038_00-06-47.png" alt="Screenshot at 06:45" loading="lazy"><figcaption>Screenshot at 06:45</figcaption></figure>
+<h3>Marking the Downtrend Sequence</h3>
+<table><thead><tr>
+<th>Swing Point</th>
+<th>Relationship</th>
+<th>Label</th>
+</tr></thead><tbody>
+<tr>
+<td>Initial high</td>
+<td>Reference</td>
+<td>High</td>
+</tr>
+<tr>
+<td>First rebound high</td>
+<td>Below prior high</td>
+<td><strong>Lower High</strong></td>
+</tr>
+<tr>
+<td>Second push down</td>
+<td>Below prior low</td>
+<td><strong>Lower Low</strong></td>
+</tr>
+<tr>
+<td>Next rebound high</td>
+<td>Below prior high</td>
+<td><strong>Lower High</strong></td>
+</tr>
+</tbody></table>
+<ul>
+<li>Do <strong>not</strong> label a low as a &quot;lower low&quot; until it actually breaks beneath the prior low. A low that is lower than the <em>original</em> high but still above the <em>most recent</em> low is technically still a <strong>higher low</strong> relative to that most recent point.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0039_00-07-22.png" alt="Screenshot at 07:21" loading="lazy"><figcaption>Screenshot at 07:21</figcaption></figure>
+<h2>Trend Reversal / Shift Point</h2>
+<p>The transition from downtrend to a potential uptrend is signalled when:</p>
+<ul>
+<li>Price pushes <strong>up</strong> from a lower low and prints a high that is <strong>higher</strong> than the previous high → a <strong>higher high</strong>.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> This higher high is your <strong>real-time validation</strong> that the market is shifting. Instead of looking to sell into the downtrend, you now begin looking to <strong>buy</strong>.</p></blockquote>
+<h3>Plotting the New Uptrend</h3>
+<p>After the shift point is confirmed:</p>
+<ol>
+<li>Redraw the path from the <strong>new low to the new high</strong>.</li>
+<li>Identify subsequent pullbacks:</li>
+</ol>
+<ul>
+<li>A low that holds <strong>above</strong> the previous low → <strong>higher low</strong>.</li>
+<li>Another pullback that holds above → another <strong>higher low</strong>.</li>
+</ul>
+<p>This sequence of higher lows confirms the new uptrend structure.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0040_00-08-20.png" alt="Screenshot at 08:18" loading="lazy"><figcaption>Screenshot at 08:18</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0041_00-08-21.png" alt="Screenshot at 08:20" loading="lazy"><figcaption>Screenshot at 08:20</figcaption></figure>
+<h2>Common Trap</h2>
+<ul>
+<li><strong>Mistaking consolidation for a trend change.</strong> If a pullback low stays above the prior higher low, the trend has <em>not</em> reversed. Entering a short trade here on the assumption that structure has broken is premature.</li>
+<li><strong>Labelling a &quot;lower low&quot; too early.</strong> A low can appear visually lower on the chart yet still be <em>above</em> the most recent structural low. Wait for an actual break of the structural point before marking the label.</li>
+</ul>
+<h2>Identifying a Higher High</h2>
+<ul>
+<li>A <strong>higher high</strong> forms when price drives through prior resistance and prints a high above the previous high.</li>
+<li>In the example shown, the market breaks through the prior peak level, creating a new high that is clearly above the last one.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0042_00-08-42.png" alt="Screenshot at 08:40" loading="lazy"><figcaption>Screenshot at 08:40</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0043_00-08-45.png" alt="Screenshot at 08:44" loading="lazy"><figcaption>Screenshot at 08:44</figcaption></figure>
+<h2>Refined Trend Structure: Downtrend → Uptrend Shift</h2>
+<p>This section walks through a full chart example (annotated with the path tool) showing a market that <strong>shifts from downtrend into uptrend</strong>.</p>
+<h3>Downtrend Phase</h3>
+<table><thead><tr>
+<th>Step</th>
+<th>Price Action</th>
+<th>Swing Point</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>Major first move from high down to low</td>
+<td>Creates initial <strong>lower low</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Consolidation, then a push down</td>
+<td>Validates with a <strong>lower high</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Repeat: push down, pull back</td>
+<td>Confirms <strong>lower low</strong></td>
+</tr>
+</tbody></table>
+<h3>Uptrend Phase (Trend Shift)</h3>
+<ol>
+<li>Market pushes up → creates a <strong>higher high</strong> (above the prior high).</li>
+<li>Pulls back down → validates with a <strong>higher low</strong>.</li>
+<li>Another run up → new <strong>higher high</strong> (higher than the previous one).</li>
+<li>Pulls back → new <strong>higher low</strong> and push to a <strong>new higher high</strong>.</li>
+</ol>
+<blockquote><p><strong>Key Rule:</strong> A trend shift is confirmed only when you see a sequence of <strong>higher highs</strong> and <strong>higher lows</strong> replacing the prior sequence of lower highs and lower lows.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0044_00-08-58.png" alt="Screenshot at 08:56" loading="lazy"><figcaption>Screenshot at 08:56</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0045_00-08-59.png" alt="Screenshot at 08:57" loading="lazy"><figcaption>Screenshot at 08:57</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0046_00-09-03.png" alt="Screenshot at 09:01" loading="lazy"><figcaption>Screenshot at 09:01</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0047_00-09-41.png" alt="Screenshot at 09:39" loading="lazy"><figcaption>Screenshot at 09:39</figcaption></figure>
+<h2>Consolidation vs. Trend: The &quot;Averaging Out&quot; Principle</h2>
+<p>A common question: <em>Why aren&#x27;t we treating every minor pullback as a new low (or high)?</em></p>
+<ul>
+<li>Price action that stays <strong>beneath the most recently validated high</strong> is simply <strong>consolidation</strong>—it does not create a new structural swing point.</li>
+<li>The <strong>higher low</strong> is valid only after the market <strong>breaks out above</strong> the prior high. Until that breakout occurs, the range between the established high and low is sideways action.</li>
+<li>When we <strong>average out</strong> the price action, we identify only the <strong>simple individual highs and lows</strong> that define the structure, ignoring the smaller in-range fluctuations.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> If a new higher high is <strong>not</strong> printed, the higher low beneath it is <strong>not valid</strong>. The relevant higher low is the lowest point reached <em>before</em> the breakout through the prior high.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0048_00-09-54.png" alt="Screenshot at 09:53" loading="lazy"><figcaption>Screenshot at 09:53</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0049_00-09-56.png" alt="Screenshot at 09:54" loading="lazy"><figcaption>Screenshot at 09:54</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0050_00-10-00.png" alt="Screenshot at 09:59" loading="lazy"><figcaption>Screenshot at 09:59</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0051_00-10-13.png" alt="Screenshot at 10:12" loading="lazy"><figcaption>Screenshot at 10:12</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0053_00-10-32.png" alt="Screenshot at 10:30" loading="lazy"><figcaption>Screenshot at 10:30</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0054_00-10-34.png" alt="Screenshot at 10:33" loading="lazy"><figcaption>Screenshot at 10:33</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0055_00-10-37.png" alt="Screenshot at 10:35" loading="lazy"><figcaption>Screenshot at 10:35</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0056_00-10-39.png" alt="Screenshot at 10:37" loading="lazy"><figcaption>Screenshot at 10:37</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0057_00-10-43.png" alt="Screenshot at 10:41" loading="lazy"><figcaption>Screenshot at 10:41</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0058_00-10-44.png" alt="Screenshot at 10:43" loading="lazy"><figcaption>Screenshot at 10:43</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0059_00-10-47.png" alt="Screenshot at 10:45" loading="lazy"><figcaption>Screenshot at 10:45</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0060_00-10-53.png" alt="Screenshot at 10:49" loading="lazy"><figcaption>Screenshot at 10:49</figcaption></figure>
+<h3>Applying the Downtrend Side</h3>
+<p>The same averaging-out logic applies to the <strong>downtrending</strong> portion of the chart:</p>
+<ol>
+<li>Initial consolidation move.</li>
+<li>Trend begins: high → <strong>lower low</strong> → <strong>lower high</strong> → <strong>lower low</strong>.</li>
+</ol>
+<p>Real charts will never look as clean as a textbook diagram; the goal is to recognise the dominant structure while ignoring noise.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0061_00-11-11.png" alt="Screenshot at 11:01" loading="lazy"><figcaption>Screenshot at 11:01</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0062_00-11-15.png" alt="Screenshot at 11:13" loading="lazy"><figcaption>Screenshot at 11:13</figcaption></figure>
+<h2>Impulses vs. Corrections</h2>
+<ul>
+<li><strong>Impulses</strong> and <strong>corrections</strong> are the two fundamental phases of price movement within a trend.</li>
+<li>A trending market alternates between an <strong>impulsive</strong> move (the strong directional leg) and a <strong>corrective</strong> move (the pullback or consolidation within that trend).</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0063_00-11-27.png" alt="Screenshot at 11:26" loading="lazy"><figcaption>Screenshot at 11:26</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0064_00-11-32.png" alt="Screenshot at 11:30" loading="lazy"><figcaption>Screenshot at 11:30</figcaption></figure>
+<h2>Uptrend Price Action: Two Types of Moves</h2>
+<p>In a clear <strong>uptrend</strong>, all price action from the initial low up to the highest high can be broken into two distinct types of moves:</p>
+<ul>
+<li><strong>Impulse moves</strong> – the pro-trend pushes</li>
+<li><strong>Corrective moves</strong> – the temporary pullbacks against the trend</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0065_00-11-42.png" alt="Screenshot at 11:40" loading="lazy"><figcaption>Screenshot at 11:40</figcaption></figure>
+<hr>
+<h2>Impulse Moves</h2>
+<h3>Definition</h3>
+<p>An <strong>impulse move</strong> is the <strong>pro-trend</strong> move that pushes price through a prior structural level:</p>
+<ul>
+<li>In an <strong>uptrend</strong>: the move that creates a <strong>higher high</strong> (breaks above the previous high).</li>
+<li>In a <strong>downtrend</strong>: the move that creates a <strong>lower low</strong> (breaks below the previous low).</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Impulse moves <strong>determine trend direction</strong>. A trend exists only while impulses are still valid (higher highs / lower lows).</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0066_00-11-51.png" alt="Screenshot at 11:49" loading="lazy"><figcaption>Screenshot at 11:49</figcaption></figure>
+<h3>Identification Criteria</h3>
+<ol>
+<li>Price pushes <strong>through</strong> a prior high (bullish impulse) or <strong>beneath</strong> a prior low (bearish impulse).</li>
+<li>The move creates a new structural extreme: a new higher high or new lower low.</li>
+<li>The impulse is the move that <strong>establishes or confirms</strong> the current trend.</li>
+</ol>
+<h3>Examples on the Chart</h3>
+<table><thead><tr>
+<th>#</th>
+<th>Type</th>
+<th>What Happens</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>Bullish impulse</td>
+<td>Pushes from a higher low up through the previous high → new higher high</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Bullish impulse</td>
+<td>Continues the uptrend, breaking to another higher high</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Bullish impulse</td>
+<td>Breaks the next structural high</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bullish impulse</td>
+<td>Confirms the ongoing uptrend</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Bearish impulse</td>
+<td>Pushes from a high down, breaking the previous low → lower low</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Bearish impulse</td>
+<td>Continues the downtrend to a new lower low</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0067_00-12-04.png" alt="Screenshot at 12:03" loading="lazy"><figcaption>Screenshot at 12:03</figcaption></figure>
+<h3>Reversal of Trend via Impulse</h3>
+<p>If, after a downtrend, price rallies and <strong>breaks above the last lower high</strong> to print a <strong>higher high</strong>, that move is the <strong>first bullish impulse</strong> of a new uptrend. Conversely, in an uptrend, a push that breaks below the last higher low to print a <strong>lower low</strong> is the <strong>first bearish impulse</strong> of a new downtrend.</p>
+<blockquote><p><strong>Key Rule:</strong> The impulse that breaks the opposing structure <strong>switches the trend label</strong>. Until that break occurs, the previous trend remains in effect.</p></blockquote>
+<hr>
+<h2>Corrective (Pullback) Moves</h2>
+<h3>Definition</h3>
+<p>A <strong>corrective move</strong> is a <strong>temporary pullback against the overall trend</strong>. It occurs between two impulses and is fully <strong>contained within the range</strong> of the preceding impulsive move.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0069_00-13-55.png" alt="Screenshot at 13:48" loading="lazy"><figcaption>Screenshot at 13:48</figcaption></figure>
+<h3>Why Corrections Occur</h3>
+<ul>
+<li>During strong impulsive moves, <strong>profit-taking</strong> by early buyers (or sellers) introduces short-term opposing pressure.</li>
+<li>Price &quot;alleviates&quot; – weakness (in an uptrend) or strength (in a downtrend) appears.</li>
+<li>Once price reaches a level where <strong>massive participation</strong> returns in the trend direction, the next impulse begins.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0070_00-14-01.png" alt="Screenshot at 14:00" loading="lazy"><figcaption>Screenshot at 14:00</figcaption></figure>
+<h3>Structural Characteristics</h3>
+<ol>
+<li><strong>Contained range:</strong> The corrective move does <strong>not</strong> break above the high of the preceding impulse, and it does <strong>not</strong> break below the low of that impulse.</li>
+<li><strong>Direction:</strong> It moves <strong>against</strong> the trend (down in an uptrend; up in a downtrend).</li>
+<li><strong>Duration/depth:</strong> Variable, but the critical structural test is whether price breaks the opposing extreme – if it does, that is a new impulse, not a correction.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0073_00-14-19.png" alt="Screenshot at 14:17" loading="lazy"><figcaption>Screenshot at 14:17</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0074_00-14-21.png" alt="Screenshot at 14:20" loading="lazy"><figcaption>Screenshot at 14:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0075_00-14-29.png" alt="Screenshot at 14:28" loading="lazy"><figcaption>Screenshot at 14:28</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> A correction is valid <strong>only while</strong> it remains inside the high-to-low range of the last impulse. The moment price <strong>breaks out of that range in the pro-trend direction</strong>, a new impulse has started.</p></blockquote>
+<h3>Common Trap</h3>
+<p>Traders sometimes mistake a <strong>deep correction</strong> for a trend reversal because price looks &quot;weak.&quot; The structural test is simple: has a new lower high / higher low formed? If <strong>no</strong>, the move is still corrective and the original trend stands.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0079_00-14-42.png" alt="Screenshot at 14:41" loading="lazy"><figcaption>Screenshot at 14:41</figcaption></figure>
+<h2>Impulse vs. Corrective Moves</h2>
+<p><strong>Core Rule:</strong></p>
+<blockquote><p><strong>Impulse moves are pro-trend. Corrective moves are counter-trend.</strong></p></blockquote>
+<p>Understanding this two-phase structure is fundamental to reading market direction. In any trend, the market alternates between:</p>
+<ul>
+<li><strong>Impulse (pro-trend) moves</strong> – strong directional pushes that define the trend.</li>
+<li><strong>Corrective (counter-trend) moves</strong> – retracements / pullbacks that run against the trend.</li>
+</ul>
+<hr>
+<h3>Uptrend Structure</h3>
+<p>When the overall averaged-out structure shows a clear uptrend:</p>
+<table><thead><tr>
+<th>Phase</th>
+<th>Direction</th>
+<th>Character</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Impulse</strong></td>
+<td>Up (pro-trend)</td>
+<td>Strong, pushes to new highs</td>
+</tr>
+<tr>
+<td><strong>Correction</strong></td>
+<td>Down (counter-trend)</td>
+<td>Pullback / retracement</td>
+</tr>
+</tbody></table>
+<p>Corrective moves are simply the phases where price moves <strong>opposite</strong> to the bigger trend – commonly called a <em>pullback</em>, <em>retracement</em>, or <em>correction</em> (all interchangeable).</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0080_00-14-50.png" alt="Screenshot at 14:49" loading="lazy"><figcaption>Screenshot at 14:49</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0081_00-14-52.png" alt="Screenshot at 14:51" loading="lazy"><figcaption>Screenshot at 14:51</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0082_00-15-05.png" alt="Screenshot at 15:04" loading="lazy"><figcaption>Screenshot at 15:04</figcaption></figure>
+<hr>
+<h3>Downtrend Structure</h3>
+<p>In a downtrend the roles reverse:</p>
+<table><thead><tr>
+<th>Phase</th>
+<th>Direction</th>
+<th>Character</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Impulse</strong></td>
+<td>Down (pro-trend)</td>
+<td>Pushes to new lows</td>
+</tr>
+<tr>
+<td><strong>Correction</strong></td>
+<td>Up (counter-trend)</td>
+<td>Pullback to the upside</td>
+</tr>
+</tbody></table>
+<p><strong>Mechanics of a corrective pullback in a downtrend:</strong></p>
+<ol>
+<li>Bearish impulse moves push price to new lows.</li>
+<li>Short sellers who profited from the sell move <strong>buy back</strong> their contracts to close positions and lock in gains.</li>
+<li>That buying pressure injects a small upward move around the new low → the <strong>corrective pullback</strong>.</li>
+<li>Price reaches a new <strong>lower high</strong>, after which the next bearish impulse follows through.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0086_00-15-37.png" alt="Screenshot at 15:36" loading="lazy"><figcaption>Screenshot at 15:36</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0087_00-15-50.png" alt="Screenshot at 15:49" loading="lazy"><figcaption>Screenshot at 15:49</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0088_00-15-54.png" alt="Screenshot at 15:52" loading="lazy"><figcaption>Screenshot at 15:52</figcaption></figure>
+<hr>
+<h2>Reading Trend Continuation vs. Reversal</h2>
+<p>Tracking impulse moves tells you the <strong>state of the trend</strong>:</p>
+<ul>
+<li><strong>Uptrend continuing</strong> → bullish impulses keep making <strong>new highs</strong>.</li>
+<li><strong>Downtrend continuing</strong> → bearish impulses keep breaking to <strong>new lows</strong>.</li>
+<li><strong>Trend reversal</strong> → a new bullish impulse breaks out of a downtrend (or vice-versa), signalling the market is shifting direction.</li>
+</ul>
+<p>The key question on every chart:</p>
+<blockquote><p><em>Is the market still printing pro-trend impulses, or has it broken into the opposite type?</em></p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0090_00-16-06.png" alt="Screenshot at 16:05" loading="lazy"><figcaption>Screenshot at 16:05</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0092_00-16-19.png" alt="Screenshot at 16:17" loading="lazy"><figcaption>Screenshot at 16:17</figcaption></figure>
+<hr>
+<h2>Trading Application: Entering at Corrective Points</h2>
+<p>The practical use of the impulse/correction framework is <strong>entry timing</strong>.</p>
+<h3>Buying in an Uptrend (Long)</h3>
+<ul>
+<li>You want to buy a market that is <strong>continually moving up</strong>, but at the <strong>lowest possible price</strong>.</li>
+<li>Buying at the top of an impulse (the new high) is sub-optimal: you miss the entire pullback and reduce your profit margin on the next up-move.</li>
+</ul>
+<p><strong>Preferred entry:</strong> the corrective / pullback zone <em>below</em> the new high.</p>
+<blockquote><p><strong>Key Rule:</strong> In an uptrend, <strong>do not chase the impulse high.</strong> Wait for the counter-trend correction and enter there. You capture: 1. The re-approach to the previous high (the pullback itself), <strong>plus</strong> 2. The next bullish impulse that breaks to a new high.  This maximises profit potential on every cycle.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0098_00-16-52.png" alt="Screenshot at 16:50" loading="lazy"><figcaption>Screenshot at 16:50</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0100_00-17-13.png" alt="Screenshot at 17:12" loading="lazy"><figcaption>Screenshot at 17:12</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0101_00-17-20.png" alt="Screenshot at 17:18" loading="lazy"><figcaption>Screenshot at 17:18</figcaption></figure>
+<h3>Selling in a Downtrend (Short)</h3>
+<p>The mirror logic applies:</p>
+<ul>
+<li>Sell <strong>around the high of the corrective pullback</strong>, not after the bearish impulse has already dropped.</li>
+<li>Entering at the top of the correction gives you the largest move to your target: the next bearish impulse breaking to a new low.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> In a downtrend, <strong>sell at the corrective high</strong>, not at the impulse low. This captures both the re-approach to the previous lower low <em>and</em> the next bearish impulse.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0103_00-17-23.png" alt="Screenshot at 17:22" loading="lazy"><figcaption>Screenshot at 17:22</figcaption></figure>
+<hr>
+<h3>Common Trap</h3>
+<table><thead><tr>
+<th>Mistake</th>
+<th>Why It&#x27;s Bad</th>
+</tr></thead><tbody>
+<tr>
+<td>Buying the top of a bullish impulse</td>
+<td>You enter at the highest price of the cycle; the next correction works against you.</td>
+</tr>
+<tr>
+<td>Shorting the bottom of a bearish impulse</td>
+<td>You enter at the lowest price; the next correction works against you.</td>
+</tr>
+<tr>
+<td>Ignoring the correction entirely</td>
+<td>You miss the optimal entry and reduce your risk-to-reward on every trade.</td>
+</tr>
+</tbody></table>
+<p><strong>Correct approach:</strong> Always identify whether you are in an impulse or a corrective phase, and plan entries <strong>with</strong> the trend but <strong>at</strong> the corrective extreme.</p>
+<h2>Identifying Impulsive vs. Corrective Moves</h2>
+<p>The core task in this phase is to label every leg of price action as either <strong>impulsive</strong> (pro-trend, breaks structure) or <strong>corrective</strong> (counter-trend, fails to break structure). This classification determines which legs are tradeable and which are not.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0104_00-17-39.png" alt="Screenshot at 17:38" loading="lazy"><figcaption>Screenshot at 17:38</figcaption></figure>
+<h3>Color-Coding Convention</h3>
+<table><thead><tr>
+<th>Colour</th>
+<th>Meaning</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Green</strong></td>
+<td>Impulsive / pro-trend move</td>
+</tr>
+<tr>
+<td><strong>Red</strong></td>
+<td>Corrective / counter-trend move</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0107_00-18-11.png" alt="Screenshot at 18:10" loading="lazy"><figcaption>Screenshot at 18:10</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0108_00-18-14.png" alt="Screenshot at 18:12" loading="lazy"><figcaption>Screenshot at 18:12</figcaption></figure>
+<h3>Identification Criteria</h3>
+<ul>
+<li><strong>Impulsive move:</strong> Price breaks through a prior structural high (in an uptrend) or prior structural low (in a downtrend). It creates a <em>new</em> extreme that extends the trend.</li>
+<li><strong>Corrective move:</strong> Price pulls back but <strong>fails</strong> to break the most recent significant low (or high). The prior structure is intact.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> A move is corrective if it does <em>not</em> displace a prior structural level. To reclassify the trend, price must actually break that level.</p></blockquote>
+<h3>Step-by-Step Marking – EUR/CHF Chart</h3>
+<p>The example below walks through a bullish phase followed by a shift to bearish.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0105_00-17-48.png" alt="Screenshot at 17:47" loading="lazy"><figcaption>Screenshot at 17:47</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0106_00-17-51.png" alt="Screenshot at 17:49" loading="lazy"><figcaption>Screenshot at 17:49</figcaption></figure>
+<ol>
+<li><strong>First impulse (bullish):</strong> A low pushes up and displaces the previous structural high → label <strong>green</strong>.</li>
+<li><strong>First correction:</strong> Market pulls back but <em>fails</em> to break the originating low → label <strong>red</strong>.</li>
+<li><strong>Second impulse (bullish):</strong> Another push creates a new high (even if only marginally) → <strong>green</strong>.</li>
+<li><strong>Second correction:</strong> Bearish pullback does not break any significant prior low → <strong>red</strong>.</li>
+<li><strong>Third impulse (bullish / pro-trend):</strong> From the next low up to a new high → <strong>green</strong>.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0109_00-18-31.png" alt="Screenshot at 18:29" loading="lazy"><figcaption>Screenshot at 18:29</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0110_00-18-32.png" alt="Screenshot at 18:31" loading="lazy"><figcaption>Screenshot at 18:31</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> A pullback is only reclassified as a new impulse if it actually breaks the last significant low (in a bull market). Without that break, it remains a correction.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0111_00-18-44.png" alt="Screenshot at 18:41" loading="lazy"><figcaption>Screenshot at 18:41</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0112_00-18-46.png" alt="Screenshot at 18:45" loading="lazy"><figcaption>Screenshot at 18:45</figcaption></figure>
+<h2>Handling Ambiguous Legs – Consolidation Zones</h2>
+<p>Sometimes a leg <em>looks</em> like it may be the start of a new trend (e.g., a push that later produces a lower low), but <strong>in real time</strong> you could not have known that. At the moment the move is forming, it simply fails to extend the existing trend.</p>
+<ul>
+<li>Such a leg is classified as a <strong>consolidation</strong>, not an impulse or a clean correction.</li>
+<li>The market fails to make a new high <em>and</em> fails to make a new low; it &quot;gets nowhere.&quot;</li>
+<li>Both of the short pushes inside the consolidation are treated as part of the same non-tradeable phase.</li>
+</ul>
+<blockquote><p><strong>Trading Rule:</strong> Consolidation / range phases are periods you generally want to <strong>stand aside from</strong>. No clear structural break exists, so neither a bullish nor a bearish impulse setup is confirmed.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0113_00-19-22.png" alt="Screenshot at 19:20" loading="lazy"><figcaption>Screenshot at 19:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0114_00-19-35.png" alt="Screenshot at 19:34" loading="lazy"><figcaption>Screenshot at 19:34</figcaption></figure>
+<h2>Trend Shift – Reclassifying Impulses and Corrections</h2>
+<p>Once price <strong>breaks a prior significant low</strong> with an impulsive downward move, the entire narrative flips:</p>
+<ul>
+<li><strong>Before the break:</strong> Impulses were bullish (up-moves); corrections were bearish (down-moves).</li>
+<li><strong>After the break:</strong> Impulses are now <strong>bearish</strong> (large down-moves); corrections are the shorter <strong>up-moves</strong>.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0115_00-20-12.png" alt="Screenshot at 20:11" loading="lazy"><figcaption>Screenshot at 20:11</figcaption></figure>
+<h3>Marking the New Downtrend Sequence</h3>
+<ol>
+<li><strong>Bearish impulse:</strong> The move from the prior high down to the new low that displaced the old low → <strong>green</strong> (pro-trend in the new direction).</li>
+<li><strong>Bullish correction:</strong> The shorter pullback up to the next high → <strong>red</strong>.</li>
+<li><strong>Next bearish impulse:</strong> Down to the subsequent low → <strong>green</strong>.</li>
+<li><strong>Immediate shift:</strong> The very next up-move (from that low to the next high) is also classified as an impulse or correction based on whether it displaces structure in the <em>current</em> (bearish) trend.</li>
+</ol>
+<blockquote><p><strong>Key Rule:</strong> After a structural break, always re-assign impulse/correction labels relative to the <strong>new</strong> trend direction. Do not carry over the old colour scheme.</p></blockquote>
+<h3>Common Trap</h3>
+<ul>
+<li><strong>Back-fitting:</strong> Looking at the chart with hindsight and labelling a consolidation leg as an impulse because it <em>eventually</em> led to a lower low. In live trading, you had no confirmation at that point; the correct real-time label was &quot;correction / consolidation,&quot; and you would have been positioned to buy, not sell. Always classify the leg <strong>as it was knowable at the time</strong>, not as the final outcome revealed it.</li>
+</ul>
+<h2>Impulse vs. Correction Identification</h2>
+<h3>Core Rule for Labeling</h3>
+<ul>
+<li><strong>Impulse:</strong> A price move that creates a <strong>new high</strong> (bullish) or a <strong>new low</strong> (bearish) beyond the most recent extreme.</li>
+<li><strong>Correction:</strong> The counter-move that retraces into the prior range <em>without</em> breaking that extreme.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> In an uptrend the sequence is <em>impulse → correction → impulse → correction → …</em>, with each impulse printing a higher high and each correction holding above the prior low. A downtrend mirrors this with lower lows.</p></blockquote>
+<h3>Reading the Sequence on a Real Chart</h3>
+<p>The transcript walks through a multi-phase sequence:</p>
+<ol>
+<li><strong>Uptrend phase</strong> – repeated impulse/correction pairs making higher highs.</li>
+<li><strong>Consolidation (range)</strong> – no new structure; impulses fail to break prior extremes.</li>
+<li><strong>Downtrend initiation</strong> – an impulse breaks the most recent swing low → bearish.</li>
+<li><strong>Immediate reversal</strong> – a subsequent impulse pushes price into new highs, validating a <strong>new uptrend</strong>.</li>
+</ol>
+<p>Once the new uptrend is confirmed, every corrective pull-back from the fresh high down to the next swing low is a <strong>bearish correction</strong> (the market&#x27;s net direction is still up). The following move from that low to the next new high is the next <strong>bullish impulse</strong>.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0116_00-21-03.png" alt="Screenshot at 21:01" loading="lazy"><figcaption>Screenshot at 21:01</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0117_00-21-05.png" alt="Screenshot at 21:04" loading="lazy"><figcaption>Screenshot at 21:04</figcaption></figure>
+<p>The impulse from the correction low to the new high:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0118_00-21-18.png" alt="Screenshot at 21:16" loading="lazy"><figcaption>Screenshot at 21:16</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0119_00-21-20.png" alt="Screenshot at 21:18" loading="lazy"><figcaption>Screenshot at 21:18</figcaption></figure>
+<p>The next corrective pull-back:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0121_00-21-27.png" alt="Screenshot at 21:25" loading="lazy"><figcaption>Screenshot at 21:25</figcaption></figure>
+<p>Continuing the pattern of impulses and corrections:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0124_00-21-35.png" alt="Screenshot at 21:33" loading="lazy"><figcaption>Screenshot at 21:33</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0125_00-21-36.png" alt="Screenshot at 21:35" loading="lazy"><figcaption>Screenshot at 21:35</figcaption></figure>
+<hr>
+<h2>Plotting Market Direction (Trend Phases)</h2>
+<p>After identifying impulses and corrections, the next step is to <strong>colour-code the directional phases</strong>:</p>
+<table><thead><tr>
+<th>Phase</th>
+<th>Visual Cue</th>
+<th>Colour Used</th>
+</tr></thead><tbody>
+<tr>
+<td>Uptrend</td>
+<td>Higher highs + higher lows</td>
+<td>Green</td>
+</tr>
+<tr>
+<td>Consolidation</td>
+<td>No new structure (range)</td>
+<td>Grey</td>
+</tr>
+<tr>
+<td>Downtrend</td>
+<td>Lower lows + lower highs</td>
+<td>Red</td>
+</tr>
+</tbody></table>
+<h3>Step-by-Step on the Example Chart</h3>
+<ol>
+<li><strong>Uptrend (green):</strong> From the initial swing low through the series of higher-high impulses.</li>
+<li><strong>Consolidation (grey):</strong> A sideways stretch where no new high or low is printed – effectively &quot;no direction.&quot;</li>
+<li><strong>Downtrend (red):</strong> An impulse from the range high breaks the range low, shifting structure to the downside.</li>
+<li><strong>Return to uptrend (green):</strong> The very next impulse breaks back above the range high, re-validating bullish structure. From that point the market resumes printing higher highs and higher lows.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0127_00-21-54.png" alt="Screenshot at 21:53" loading="lazy"><figcaption>Screenshot at 21:53</figcaption></figure>
+<p>Marking the uptrend phases:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0128_00-22-08.png" alt="Screenshot at 22:06" loading="lazy"><figcaption>Screenshot at 22:06</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0129_00-22-13.png" alt="Screenshot at 22:12" loading="lazy"><figcaption>Screenshot at 22:12</figcaption></figure>
+<p>Consolidation zone left grey:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0130_00-22-20.png" alt="Screenshot at 22:18" loading="lazy"><figcaption>Screenshot at 22:18</figcaption></figure>
+<p>Downtrend segment marked:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0131_00-22-30.png" alt="Screenshot at 22:28" loading="lazy"><figcaption>Screenshot at 22:28</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0132_00-22-34.png" alt="Screenshot at 22:33" loading="lazy"><figcaption>Screenshot at 22:33</figcaption></figure>
+<p>Summary view – direction formulated via high/low structure and impulse/correction labels:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0134_00-22-42.png" alt="Screenshot at 22:41" loading="lazy"><figcaption>Screenshot at 22:41</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0135_00-22-58.png" alt="Screenshot at 22:56" loading="lazy"><figcaption>Screenshot at 22:56</figcaption></figure>
+<blockquote><p><strong>Practical note:</strong> Real charts look messier than the idealised diagram. The plotting above is for <em>theory</em>; when you apply the method to live charts you will simplify to only the most significant structure points.</p></blockquote>
+<hr>
+<h2>Break of Structure (BOS) – Introduction</h2>
+<p><strong>Break of Structure (BOS):</strong> A markup event that occurs whenever price <strong>closes beyond a prior swing high or swing low</strong>, signalling that the current structure has been broken in one direction.</p>
+<ul>
+<li>In an <strong>uptrend</strong>, a BOS is the close <em>above</em> the most recent impulse high → trend continuation.</li>
+<li>In a <strong>downtrend</strong>, a BOS is the close <em>below</em> the most recent impulse low → trend continuation.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Every new high (in a bull phase) or new low (in a bear phase) that is <em>exceeded by a close</em> constitutes a BOS. The structure has literally broken; the old support/resistance level is now the opposite (resistance becomes support or vice-versa).</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0136_00-23-31.png" alt="Screenshot at 23:29" loading="lazy"><figcaption>Screenshot at 23:29</figcaption></figure>
+<p>When price breaks the high printed in the prior impulse:</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0137_00-23-34.png" alt="Screenshot at 23:32" loading="lazy"><figcaption>Screenshot at 23:32</figcaption></figure>
+<h2>Break of Structure (BOS)</h2>
+<h3>Definition &amp; Identification</h3>
+<p><strong>Break of Structure (BOS):</strong> The event where price pushes through a prior structural level—specifically a previous <strong>high</strong> or <strong>low</strong>—into a new extreme.</p>
+<ul>
+<li>A <strong>bullish BOS</strong> occurs when price breaks above the most recent swing high, printing a new high.</li>
+<li>A <strong>bearish BOS</strong> occurs when price breaks below the most recent swing low, printing a new low.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> BOS always takes place <em>at</em> the prior high or prior low—the exact level where the existing structure is &quot;broken&quot; into a new extreme.</p></blockquote>
+<p>The BOS tool simplifies and visualises where these breaks are occurring, keeping the analysis aligned with the prevailing trend direction. BOS events are later used as <strong>trade confirmations</strong> to formulate entries, stops, and targets.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0138_00-24-03.png" alt="Screenshot at 24:01" loading="lazy"><figcaption>Screenshot at 24:01</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0139_00-24-05.png" alt="Screenshot at 24:03" loading="lazy"><figcaption>Screenshot at 24:03</figcaption></figure>
+<h3>Reversal BOS (&quot;Breaker Structure&quot;)</h3>
+<p><strong>Breaker Structure</strong> (also called <strong>Change of Character / CHoCH</strong> in other frameworks): A BOS that shifts the trend direction. The speaker prefers the term <em>breaker structure</em> and deliberately avoids the &quot;CHoCH&quot; label throughout the course.</p>
+<p><strong>Identification criteria:</strong></p>
+<ol>
+<li>The market has been printing a series of <strong>bullish</strong> BOS events (higher highs → new highs).</li>
+<li>Price then pushes through the most recent swing <strong>low</strong> into a <strong>new low</strong>—the first bearish break after a run of bullish breaks.</li>
+<li>This single bearish BOS signals a <strong>trend reversal</strong> (or at minimum a loss of bullish structure).</li>
+</ol>
+<blockquote><p><strong>Key Rule:</strong> A reversal BOS is the <em>first</em> break in the opposite direction after a sustained series of same-direction breaks. It marks the point where the prior trend&#x27;s structure is invalidated.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0140_00-24-25.png" alt="Screenshot at 24:23" loading="lazy"><figcaption>Screenshot at 24:23</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0141_00-24-43.png" alt="Screenshot at 24:41" loading="lazy"><figcaption>Screenshot at 24:41</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0142_00-24-48.png" alt="Screenshot at 24:47" loading="lazy"><figcaption>Screenshot at 24:47</figcaption></figure>
+<h3>Continuation BOS</h3>
+<p>After a reversal BOS confirms the new direction, subsequent BOS events in that same direction act as <strong>impulses that validate continuation</strong>:</p>
+<ul>
+<li>Price fails to break the nearby high (no bullish BOS forms).</li>
+<li>Price instead pushes through the next low → a <strong>bearish impulse</strong> BOS.</li>
+<li>This confirms the downward trend is still active.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Not every swing produces a BOS. A level must actually be <em>pushed through</em> for a break to register. If price tags a level but holds, no BOS has occurred.</p></blockquote>
+<h2>Practical Example: AUD/JPY</h2>
+<p>The course walks through a short AUD/JPY phase to apply the framework step-by-step:</p>
+<table><thead><tr>
+<th>Step</th>
+<th>Action</th>
+<th>Structural Effect</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>Price pushes down from a high</td>
+<td>Creates a <strong>lower high</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Price pushes down further</td>
+<td>Creates a <strong>lower low</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Until the most recent high is broken, the <strong>downward</strong> structure remains intact</td>
+<td>No bullish BOS yet</td>
+</tr>
+</tbody></table>
+<blockquote><p><strong>Key Rule:</strong> A trend direction does not change until the relevant structural level (in this case, the last confirmed high) is actually broken. Lower highs and lower lows alone define the <em>shape</em> of the move but do not, by themselves, constitute a BOS in the opposite direction.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0143_00-25-59.png" alt="Screenshot at 25:58" loading="lazy"><figcaption>Screenshot at 25:58</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0144_00-26-07.png" alt="Screenshot at 26:06" loading="lazy"><figcaption>Screenshot at 26:06</figcaption></figure>
+<h3>Common Trap</h3>
+<ul>
+<li><strong>Mistake:</strong> Assuming a lower high equals a reversal. A lower high is simply part of the <em>downtrend structure</em>; a true reversal requires a BOS through a prior high (bullish) or prior low (bearish).</li>
+<li><strong>Mistake:</strong> Using inconsistent terminology (BOS vs. CHoCH) across a single chart. Stick to one convention—this course uses <strong>BOS for all structural breaks</strong> and labels reversal breaks specifically as <strong>breaker structures</strong>.</li>
+</ul>
+<h2>Consolidation &amp; Valid Low After a Non-Breaking Pullback</h2>
+<ul>
+<li>When the market pulls back but <strong>fails to make a new low</strong>, the prior low remains the <strong>valid low</strong>.</li>
+<li>All price action between the valid low and the consolidation highs is classified as a <strong>consolidative move</strong> — it does not invalidate the trend.</li>
+<li>The market <em>can</em> pull up near the top of the consolidation range and still resume the downtrend, because no structural break has occurred.</li>
+</ul>
+<h3>Marking the BOS Lines in a Consolidative Move</h3>
+<ol>
+<li>Draw a <strong>BOS line</strong> at the consolidation high (keep it simple — one clean line).</li>
+<li>Draw a second <strong>BOS line</strong> at the valid low.</li>
+<li><strong>Interpretation:</strong></li>
+</ol>
+<ul>
+<li>Push <em>through</em> the low → bearish BOS → downtrend/impulse continues.</li>
+<li>Close <em>above</em> the high → bullish BOS → uptrend begins.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> A BOS is confirmed only when price <strong>closes</strong> beyond the reference level. A wick that pokes through is <strong>not</strong> a valid break (covered in the next section).</p></blockquote>
+<h2>Two Scenarios After a Bullish BOS</h2>
+<p>Once price closes above the previous high (first bullish BOS), a <strong>new valid low</strong> is established. From that point, two divergent paths are possible:</p>
+<table><thead><tr>
+<th>Scenario</th>
+<th>Price Action</th>
+<th>Structural Implication</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Bullish continuation</strong></td>
+<td>New low forms → push higher (BOS on the high)</td>
+<td>Uptrend continues; higher lows + higher highs</td>
+</tr>
+<tr>
+<td><strong>Bearish reversal</strong></td>
+<td>Price pushes down through the valid low (BOS on the low)</td>
+<td>Downtrend begins; potential bearish impulses</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0145_00-27-48.png" alt="Screenshot at 27:46" loading="lazy"><figcaption>Screenshot at 27:46</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0146_00-27-50.png" alt="Screenshot at 27:48" loading="lazy"><figcaption>Screenshot at 27:48</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0147_00-28-06.png" alt="Screenshot at 28:04" loading="lazy"><figcaption>Screenshot at 28:04</figcaption></figure>
+<h2>Resolving the Scenarios: What Actually Happened</h2>
+<ol>
+<li>Price pushed into a <strong>new high</strong> → clear bullish BOS confirmed at the previous-high level.</li>
+<li>This new high establishes the next <strong>valid low</strong> (the higher low that preceded the move up).</li>
+<li>A subsequent pullback tested that valid low but <strong>stopped short</strong> (wick only), then price pushed up to print another new high.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0148_00-28-25.png" alt="Screenshot at 28:23" loading="lazy"><figcaption>Screenshot at 28:23</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0149_00-28-33.png" alt="Screenshot at 28:32" loading="lazy"><figcaption>Screenshot at 28:32</figcaption></figure>
+<h3>Updated Structure After the Second BOS</h3>
+<ul>
+<li><strong>New higher low</strong> is marked at the point where price stopped and reversed.</li>
+<li>The range from that higher low up to the next high defines the <strong>next BOS level</strong>.</li>
+<li>Two working levels reappear:</li>
+<li><strong>Upside:</strong> pull back → push through the high → new high (bullish continuation).</li>
+<li><strong>Downside:</strong> break through the higher low → downtrend begins.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0150_00-28-57.png" alt="Screenshot at 28:55" loading="lazy"><figcaption>Screenshot at 28:55</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0151_00-29-00.png" alt="Screenshot at 28:58" loading="lazy"><figcaption>Screenshot at 28:58</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0152_00-29-13.png" alt="Screenshot at 29:12" loading="lazy"><figcaption>Screenshot at 29:12</figcaption></figure>
+<h2>Wick Breaks vs. Close Breaks (Preview)</h2>
+<ul>
+<li>In the example, price <em>did</em> dip to the valid-low zone but only penetrated with a <strong>wick</strong> (shadow), not a full candle close.</li>
+<li><strong>Wick-only penetration ≠ BOS.</strong> The structure remains intact.</li>
+<li>The full treatment of wick-vs-close logic and how it affects invalidation is covered in the following section.</li>
+</ul>
+<h2>Wicks vs. Closures: What Validates a Trend Change</h2>
+<h3>The Core Distinction</h3>
+<ul>
+<li><strong>Wick (shadow):</strong> The thin &quot;stick&quot; extending from a candle body. A wick indicates <strong>rejection</strong> of price action — it tells you price <em>touched</em> a level but did not <em>close</em> beyond it.</li>
+<li><strong>Candle body (close):</strong> The filled block (blue/grey). A body indicates <strong>confirmation</strong> — price actually traded and settled beyond a level.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> A wick poking through a support/resistance level is <strong>not</strong> a valid closure or trend-change signal. Trend validation requires <strong>closures</strong> (body) beyond the level, not merely a wick.</p></blockquote>
+<h3>Practical Implication</h3>
+<table><thead><tr>
+<th>Observation</th>
+<th>Interpretation</th>
+</tr></thead><tbody>
+<tr>
+<td>Wick pushes below a prior low</td>
+<td>Price <em>reached</em> the level; possible upcoming reversal, but <strong>not yet confirmed</strong></td>
+</tr>
+<tr>
+<td>Body closes below a prior low</td>
+<td><strong>BOS (Break of Structure)</strong> – confirmed bearish shift</td>
+</tr>
+<tr>
+<td>Wick pushes above a prior high (in a down phase)</td>
+<td>Price <em>reached</em> the level; no confirmation of bullish shift</td>
+</tr>
+<tr>
+<td>Body closes above a prior high</td>
+<td><strong>BOS</strong> – confirmed bullish shift</td>
+</tr>
+</tbody></table>
+<h2>Consolidation: The &quot;No-Man&#x27;s Land&quot; Phase</h2>
+<p>When a wick forms <strong>beneath</strong> a low <em>and</em> a wick forms <strong>above</strong> a high within the same range, with <strong>no body closing</strong> on either side, the market enters a <strong>consolidation</strong> (chop) phase.</p>
+<ul>
+<li>No directional bias can be confirmed until a <strong>closure</strong> breaks out of the range.</li>
+<li>During consolidation, the market has effectively &quot;undecided&quot; the next move.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Until the market produces a <strong>break-and-close</strong> in one direction, treat the range as consolidation. Do not call a trend reversal based on wicks alone.</p></blockquote>
+<h2>Plotting BOS (Break of Structure) on the Chart</h2>
+<h3>Identification Criteria</h3>
+<p>A <strong>BOS</strong> is confirmed when:</p>
+<ol>
+<li>A prior <strong>swing high</strong> or <strong>swing low</strong> has been marked.</li>
+<li>Price produces a <strong>body closure</strong> that breaks <em>through</em> that level.</li>
+<li>The direction of the closure determines whether it is a <strong>bearish BOS</strong> (close below a low) or <strong>bullish BOS</strong> (close above a high).</li>
+</ol>
+<h3>Step-by-Step Workflow</h3>
+<ol>
+<li><strong>Mark swing highs and swing lows</strong> on the chart.</li>
+<li><strong>Identify the most recent structural level</strong> (e.g., the last lower low in an uptrend).</li>
+<li><strong>Wait for a body closure</strong> beyond that level.</li>
+<li><strong>Label the break as BOS</strong> – this is your first confirmation of a potential trend change.</li>
+<li><strong>Expect the next leg</strong> to follow the impulse/correction pattern:</li>
+</ol>
+<ul>
+<li>Bearish BOS → look for bullish correction, then next bearish impulse, and so on.</li>
+<li>Bullish BOS → look for bearish correction, then next bullish impulse, and so on.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0153_00-31-15.png" alt="Screenshot at 31:14" loading="lazy"><figcaption>Screenshot at 31:14</figcaption></figure>
+<h3>Example Sequence (from the video)</h3>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0154_00-31-18.png" alt="Screenshot at 31:17" loading="lazy"><figcaption>Screenshot at 31:17</figcaption></figure>
+<ol>
+<li><strong>Uptrend established:</strong> Bullish impulse → bearish correction → bullish impulse → bearish correction → bullish impulse → bearish correction.</li>
+<li><strong>Consolidation:</strong> Market chops with wicks on both sides; no closures → &quot;no-man&#x27;s land.&quot;</li>
+<li><strong>Bearish BOS:</strong> Price breaks and <em>closes</em> below the prior low (the first marked low from the uptrend). This is the <strong>first indication</strong> the trend may be reversing.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0155_00-31-31.png" alt="Screenshot at 31:30" loading="lazy"><figcaption>Screenshot at 31:30</figcaption></figure>
+<h3>Post-BOS Expectation</h3>
+<p>Once the bearish BOS is confirmed, the projected structure shifts:</p>
+<blockquote><p><strong>New expected sequence:</strong> Bearish impulse → bullish correction → bearish impulse → bullish correction → …</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0156_00-31-52.png" alt="Screenshot at 31:51" loading="lazy"><figcaption>Screenshot at 31:51</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0157_00-31-57.png" alt="Screenshot at 31:56" loading="lazy"><figcaption>Screenshot at 31:56</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0158_00-31-59.png" alt="Screenshot at 31:58" loading="lazy"><figcaption>Screenshot at 31:58</figcaption></figure>
+<p>This first BOS is the <strong>first indication</strong> the trend could be changing direction.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0159_00-32-01.png" alt="Screenshot at 32:00" loading="lazy"><figcaption>Screenshot at 32:00</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0160_00-32-05.png" alt="Screenshot at 32:04" loading="lazy"><figcaption>Screenshot at 32:04</figcaption></figure>
+<h2>Why Use BOS Instead of Manual Impulse/CORR Annotations?</h2>
+<ul>
+<li><strong>Cleaner chart:</strong> Marking discrete BOS levels with swing highs/lows is far simpler than drawing every individual impulse and correction line.</li>
+<li><strong>Trend confirmation:</strong> BOS directly answers &quot;Is the trend still valid, or has it broken?&quot;</li>
+<li><strong>Structure tidiness:</strong> Compared to the earlier approach of labeling every HHL/LLH, the BOS method keeps the chart uncluttered and easy to read.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0161_00-32-14.png" alt="Screenshot at 32:13" loading="lazy"><figcaption>Screenshot at 32:13</figcaption></figure>
+<blockquote><p><strong>Comparison snapshot – old method (messy impulse lines):</strong> <figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0162_00-32-17.png" alt="Screenshot at 32:15" loading="lazy"><figcaption>Screenshot at 32:15</figcaption></figure>  <strong>Comparison snapshot – BOS method (clean levels):</strong> <figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0163_00-32-21.png" alt="Screenshot at 32:19" loading="lazy"><figcaption>Screenshot at 32:19</figcaption></figure></p></blockquote>
+<p>From this point forward, the workflow is: <strong>mark the next structural level → wait for a closure through it → label BOS → project the next impulse/correction sequence.</strong></p>
+<h2>Breaks of Structure: Directional Signal</h2>
+<p>A confirmed <strong>break of structure (BOS)</strong> gives a binary directional cue:</p>
+<table><thead><tr>
+<th>Break Location</th>
+<th>Direction</th>
+</tr></thead><tbody>
+<tr>
+<td>Price breaks <strong>above</strong> the last swing high</td>
+<td>Uptrend continuation / new higher high</td>
+</tr>
+<tr>
+<td>Price breaks <strong>below</strong> the last swing low</td>
+<td>Downtrend continuation / new lower low</td>
+</tr>
+</tbody></table>
+<p>Each subsequent break repeats this logic, providing a <strong>clear, mechanical way</strong> to determine trend direction and to react to whether the break is:</p>
+<ul>
+<li><strong>Pro-trend</strong> (continuing the prevailing impulse), or</li>
+<li><strong>Counter-trend / Reversal</strong> (the start of a new opposing trend).</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> The break tells you <em>which way the market is going</em>; it does <strong>not</strong> require you to trade every internal wiggle before the break.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0164_00-32-27.png" alt="Screenshot at 32:25" loading="lazy"><figcaption>Screenshot at 32:25</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0165_00-32-45.png" alt="Screenshot at 32:43" loading="lazy"><figcaption>Screenshot at 32:43</figcaption></figure>
+<hr>
+<h2>Internal Structure: Definition &amp; Significance</h2>
+<p><strong>Internal structure</strong> = any price action that occurs <em>within</em> a single impulsive leg (i.e., above the impulse low and below the impulse high).</p>
+<h3>Identification Criteria</h3>
+<ul>
+<li>Identify the bounding impulse: from the <strong>impulse low</strong> to the <strong>impulse high</strong>.</li>
+<li>Every high/low formed <em>between</em> those two levels is <strong>internal</strong> (corrective).</li>
+<li>The market is free to create complex lower-timeframe price action inside this zone.</li>
+</ul>
+<h3>Practical Implication</h3>
+<ul>
+<li>No urgency to enter; internal moves are <strong>corrective</strong>, not impulsive.</li>
+<li>Any trade taken on an internal structure break is <strong>lower probability</strong> because it fights the larger trend.</li>
+<li>A true trend reversal is only confirmed when price breaks <em>through</em> the bounding high or low of the impulse.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0166_00-33-15.png" alt="Screenshot at 33:14" loading="lazy"><figcaption>Screenshot at 33:14</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0167_00-33-22.png" alt="Screenshot at 33:20" loading="lazy"><figcaption>Screenshot at 33:20</figcaption></figure>
+<hr>
+<h2>The #1 Mistake: Misreading Internal Structure as a Reversal</h2>
+<h3>The Trap Sequence</h3>
+<ol>
+<li>An <strong>impulse</strong> leg completes (low → high).</li>
+<li>A <strong>correction</strong> begins: a new low forms, then a lower high (both internal).</li>
+<li>Price then <strong>breaks below</strong> the internal low.</li>
+<li>The trader sees this break and assumes a <strong>change in structure → trend reversal</strong> (sell signal).</li>
+</ol>
+<h3>Why It&#x27;s Wrong</h3>
+<ul>
+<li>The break occurred <em>within</em> the impulse bounds.</li>
+<li>The larger trend (impulse → correction → impulse) is <strong>intact</strong>.</li>
+<li>The &quot;broken&quot; level was only an internal corrective low, not a structural high/low of the trend.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> A break of an <em>internal</em> low does <strong>not</strong> invalidate the prevailing uptrend. The trend only reverses on a break of the <em>last impulse low</em> (the structural low).</p></blockquote>
+<h3>What Happens If You Enter Anyway</h3>
+<ul>
+<li>You sell from the internal high on a pullback.</li>
+<li>The market resumes its next <strong>impulsive move</strong> upward.</li>
+<li>Your short is stopped out or run into the next new high → <strong>you get &quot;killed&quot; on the sell</strong> into a market that never actually reversed structure.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0168_00-33-59.png" alt="Screenshot at 33:58" loading="lazy"><figcaption>Screenshot at 33:58</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0169_00-34-38.png" alt="Screenshot at 34:37" loading="lazy"><figcaption>Screenshot at 34:37</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0170_00-34-52.png" alt="Screenshot at 34:51" loading="lazy"><figcaption>Screenshot at 34:51</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0171_00-35-08.png" alt="Screenshot at 35:06" loading="lazy"><figcaption>Screenshot at 35:06</figcaption></figure>
+<h3>Correct Interpretation at a Glance</h3>
+<table><thead><tr>
+<th>Scenario</th>
+<th>What Actually Happened</th>
+<th>Correct Action</th>
+</tr></thead><tbody>
+<tr>
+<td>Internal low broken</td>
+<td>Corrective move inside an intact impulse</td>
+<td><strong>No trade</strong> or counter-trend scalp (lower probability)</td>
+</tr>
+<tr>
+<td>Structural impulse low broken</td>
+<td>True break of trend structure</td>
+<td>Now look for <strong>reversal / new-trend</strong> entries</td>
+</tr>
+</tbody></table>
+<blockquote><p><strong>Key Rule:</strong> Before acting on any break, first ask: <em>&quot;Is this level internal to the last impulse, or is it a structural high/low?&quot;</em> Only the latter carries the weight of a genuine trend change.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0168_00-33-59.png" alt="Screenshot at 33:58" loading="lazy"><figcaption>Screenshot at 33:58</figcaption></figure>
+<h2>Internal vs. External Structure – Avoiding the BoS Illusion</h2>
+<h3>Valid Break of Structure (BoS)</h3>
+<p>A <strong>Break of Structure</strong> is confirmed only when price creates a new structural extreme that breaks the <em>last</em> valid high (in an uptrend) or low (in a downtrend), signalling a new <strong>impulse</strong> in that direction.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0172_00-35-22.png" alt="Screenshot at 35:21" loading="lazy"><figcaption>Screenshot at 35:21</figcaption></figure>
+<ul>
+<li>A new <strong>higher high</strong> above the previous structural high → bullish BoS → new impulsive move up.</li>
+<li>Price then follows the classic <strong>impulse → correction → impulse</strong> rhythm.</li>
+<li>If the market subsequently pushes <em>down</em> through the most recent structural low, that constitutes a <strong>bearish BoS</strong> and opens a valid sell setup.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0173_00-35-24.png" alt="Screenshot at 35:23" loading="lazy"><figcaption>Screenshot at 35:23</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> You may act (buy or sell) only after a <em>clear</em> BoS has printed — i.e., bullish impulses are breaking into bearish impulses (or vice-versa). Until that happens, the prior trend remains in force.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0174_00-35-44.png" alt="Screenshot at 35:43" loading="lazy"><figcaption>Screenshot at 35:43</figcaption></figure>
+<hr>
+<h3>The Internal-Structure Trap</h3>
+<p>What looks like a &quot;higher high&quot; on the surface can be <strong>nothing more than a piece of internal structure</strong> — a corrective wiggle between two major structural points.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0175_00-35-58.png" alt="Screenshot at 35:56" loading="lazy"><figcaption>Screenshot at 35:56</figcaption></figure>
+<ul>
+<li>Internal structure <strong>does not</strong> tell you the broader trend story.</li>
+<li>Selling (or buying) into an internal reversal assumes a BoS that has <em>not</em> actually occurred.</li>
+<li><strong>Consequence:</strong> When the market resumes the dominant impulse, the internal-trade loser is stopped out and confused about &quot;why it happened.&quot;</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Working <em>only</em> off the clear high/low (external) structure of the market — and ignoring internal wiggles — is the single simplest way to avoid one of the most common structure-trading mistakes.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0176_00-36-30.png" alt="Screenshot at 36:28" loading="lazy"><figcaption>Screenshot at 36:28</figcaption></figure>
+<hr>
+<h3>Worked Example: The &quot;Phantom&quot; BoS</h3>
+<p>The instructor walks through a live chart that <em>appears</em> to show a bullish BoS over two consecutive highs.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0177_00-36-39.png" alt="Screenshot at 36:38" loading="lazy"><figcaption>Screenshot at 36:38</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0178_00-36-52.png" alt="Screenshot at 36:51" loading="lazy"><figcaption>Screenshot at 36:51</figcaption></figure>
+<p><strong>What many traders see (and trade):</strong></p>
+<ol>
+<li>Price breaks over the previous highs → &quot;Bullish BoS → uptrend confirmed.&quot;</li>
+<li>They wait for a pullback, expecting to <strong>buy the retracement</strong>.</li>
+<li>Surface read: &quot;Two breaks over two highs = strong uptrend.&quot;</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0179_00-37-06.png" alt="Screenshot at 36:51" loading="lazy"><figcaption>Screenshot at 36:51</figcaption></figure>
+<p><strong>The correct structural read:</strong></p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0180_00-37-20.png" alt="Screenshot at 37:19" loading="lazy"><figcaption>Screenshot at 37:19</figcaption></figure>
+<ul>
+<li>Look at the <strong>last major low</strong> that price printed. Everything <em>above</em> that low is <strong>internal structure</strong> — no true BoS has occurred.</li>
+<li>Trace the <strong>impulsive move</strong>: it began at the prior structural high and ran <em>down</em> to that low.</li>
+<li>No subsequent price action has broken back over the original structural high, so <strong>no new trend change</strong> is confirmed.</li>
+<li>The &quot;breaks&quot; visible on the surface are merely a <strong>corrective move</strong> within the existing downtrend, likely to be followed by a <em>further</em> downward impulse.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> If the impulsive move has not been broken by a new structural extreme, the trend has <em>not</em> changed. The apparent BoS is an <strong>illusion</strong> created by internal correction.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0181_00-37-32.png" alt="Screenshot at 37:31" loading="lazy"><figcaption>Screenshot at 37:31</figcaption></figure>
+<p><strong>Correct bias in this example:</strong></p>
+<ul>
+<li>Do <strong>not</strong> enter long on the pullback.</li>
+<li>If anything, the valid signal is to <strong>continue selling</strong> (or stay out of longs), because no structural change away from the bearish impulse has printed.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0182_00-38-02.png" alt="Screenshot at 38:00" loading="lazy"><figcaption>Screenshot at 38:00</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0183_00-38-03.png" alt="Screenshot at 38:02" loading="lazy"><figcaption>Screenshot at 38:02</figcaption></figure>
+<hr>
+<h3>Quick-Reference Checklist</h3>
+<table><thead><tr>
+<th>Question to Ask</th>
+<th>Valid Signal?</th>
+<th>Internal (Ignore)?</th>
+</tr></thead><tbody>
+<tr>
+<td>Did price break the <em>last structural</em> high/low?</td>
+<td>✅ BoS confirmed</td>
+<td></td>
+</tr>
+<tr>
+<td>Is the &quot;break&quot; merely price oscillating between two major extremes?</td>
+<td></td>
+<td>✅ Internal – no trade</td>
+</tr>
+<tr>
+<td>Has a new impulse <em>in the opposite direction</em> started?</td>
+<td>✅ Trend change</td>
+<td></td>
+</tr>
+<tr>
+<td>Is the move just a correction within the existing impulse?</td>
+<td></td>
+<td>✅ Wait for true BoS</td>
+</tr>
+</tbody></table>
+<blockquote><p><strong>Common Trap:</strong> Pattern-matching a &quot;higher high / lower low&quot; without first anchoring to the <strong>most recent major structural extreme</strong>. The result is trading noise as if it were signal.</p></blockquote>
+<h2>Meaningless Pullback Moves: Corrective vs. Impulsive</h2>
+<p>A common structural trap: the market creates a low, then rallies, making it <em>look</em> like a new uptrend is beginning. Traders get drawn into buying, but the move is actually just a <strong>corrective pullback</strong> within the prevailing downtrend.</p>
+<h3>Why the &quot;Uptrend&quot; Illusion Forms</h3>
+<ul>
+<li>Price prints a new swing low, then rallies back toward prior highs.</li>
+<li>On the surface, this mimics a break of structure (BOS) to the upside.</li>
+<li>In reality, the rally is merely a <strong>corrective impulse</strong> — no directional change in the higher-timeframe structure has occurred.</li>
+<li>The market immediately launches a new impulsive move into <strong>lower lows</strong>, invalidating the apparent breakout.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> A valid break of structure requires <strong>impulses to change direction</strong>. If you only see a single corrective rally between two bearish impulses, the structure is still bearish. Do not treat the pullback as a reversal.</p></blockquote>
+<h3>What a Valid Break Would Look Like</h3>
+<table><thead><tr>
+<th>In Valid Break</th>
+<th>In Meaningless Pullback</th>
+</tr></thead><tbody>
+<tr>
+<td>Create a low → pull back to highs → create a <em>new</em> low → push <strong>above</strong> structural highs</td>
+<td>Create a low → rally toward highs → then break <em>down</em> again</td>
+</tr>
+<tr>
+<td>Multiple impulses confirm the directional shift</td>
+<td>Only one corrective impulse between two bearish impulses</td>
+</tr>
+<tr>
+<td>Structure genuinely reverses</td>
+<td>Structure remains intact (downtrend)</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0184_00-38-16.png" alt="Screenshot at 38:15" loading="lazy"><figcaption>Screenshot at 38:15</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0185_00-38-20.png" alt="Screenshot at 38:19" loading="lazy"><figcaption>Screenshot at 38:19</figcaption></figure>
+<h3>Practical Implication</h3>
+<p>Treat the pullback as a <strong>correction to sell from</strong>, anticipating further bearish impulses. Do not long the bounce.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0186_00-38-24.png" alt="Screenshot at 38:23" loading="lazy"><figcaption>Screenshot at 38:23</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0187_00-38-29.png" alt="Screenshot at 38:28" loading="lazy"><figcaption>Screenshot at 38:28</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0188_00-38-33.png" alt="Screenshot at 38:31" loading="lazy"><figcaption>Screenshot at 38:31</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0189_00-38-44.png" alt="Screenshot at 38:42" loading="lazy"><figcaption>Screenshot at 38:42</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0190_00-38-48.png" alt="Screenshot at 38:46" loading="lazy"><figcaption>Screenshot at 38:46</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0191_00-38-57.png" alt="Screenshot at 38:56" loading="lazy"><figcaption>Screenshot at 38:56</figcaption></figure>
+<hr>
+<h2>Liquidity Sweeps vs. True Breaks of Structure</h2>
+<p>One of the easiest structural mistakes: confusing a <strong>liquidity sweep</strong> with a genuine break of structure.</p>
+<h3>Defining a Liquidity Sweep</h3>
+<p>A <strong>liquidity sweep</strong> occurs when price:</p>
+<ol>
+<li>Pushes <strong>above</strong> a swing high (or <strong>below</strong> a swing low).</li>
+<li>Captures resting orders (stop-losses, breakout entries) at that level.</li>
+<li><strong>Reverses sharply</strong> in the opposite direction.</li>
+</ol>
+<blockquote><p><strong>Key Rule:</strong> Although a sweep <em>appears</em> to break structure on the surface, it is the <strong>opposite</strong> of a true BOS. The move is very likely to reverse against the sweep direction.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0192_00-39-01.png" alt="Screenshot at 38:58" loading="lazy"><figcaption>Screenshot at 38:58</figcaption></figure>
+<h3>The Differentiator: Candle Closures</h3>
+<p>The single most reliable filter separating a true BOS from a liquidity sweep is <strong>candle body closure</strong> through the structural level.</p>
+<table><thead><tr>
+<th>Feature</th>
+<th>True Break of Structure</th>
+<th>Liquidity Sweep</th>
+</tr></thead><tbody>
+<tr>
+<td>Candle behaviour at level</td>
+<td>Large <strong>body</strong> closes beyond the swing high/low</td>
+<td>Only a <strong>wick</strong> pokes through; body stays on the original side</td>
+</tr>
+<tr>
+<td>What it signals</td>
+<td>Confirmed, closed price action → continuation</td>
+<td>Rejection / rejected price action → reversal</td>
+</tr>
+<tr>
+<td>Likely follow-through</td>
+<td>Trend continues in the break direction</td>
+<td>Sharp reversal against the sweep</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0193_00-40-07.png" alt="Screenshot at 40:06" loading="lazy"><figcaption>Screenshot at 40:06</figcaption></figure>
+<h4>Reading Bodies vs. Wicks</h4>
+<ul>
+<li><strong>Wick (tail):</strong> Price <em>attempted</em> the level but was rejected. The body never crossed it. → Buyers (or sellers) are too strong; the next likely move continues the original trend.</li>
+<li><strong>Body (candle close):</strong> Price <em>confirmed</em> the level with a full close. → Structural shift is validated.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0194_00-40-15.png" alt="Screenshot at 40:13" loading="lazy"><figcaption>Screenshot at 40:13</figcaption></figure>
+<h3>Worked Example</h3>
+<ol>
+<li><strong>True BOS (uptrend continuation):</strong> A swing high and low are established. Price then prints a candle whose <strong>body closes above</strong> the prior high. This confirms continuation of the uptrend.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0195_00-40-21.png" alt="Screenshot at 40:20" loading="lazy"><figcaption>Screenshot at 40:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0196_00-40-23.png" alt="Screenshot at 40:21" loading="lazy"><figcaption>Screenshot at 40:21</figcaption></figure>
+<ol>
+<li><strong>Liquidity sweep (not a BOS):</strong> At a swing low, price wicks <em>below</em> the level but the candle <strong>body stays above it</strong>. No closure. This tells you selling was rejected — buyers are too strong. Do <strong>not</strong> treat this as a bearish break; the next likely move is a return to the upside.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0197_00-40-34.png" alt="Screenshot at 40:33" loading="lazy"><figcaption>Screenshot at 40:33</figcaption></figure>
+<blockquote><p><strong>Simple Rule:</strong> No candle closure through structure = <strong>not</strong> a break. Treat it as a liquidity sweep and trade in the direction of the original trend.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0198_00-40-56.png" alt="Screenshot at 40:55" loading="lazy"><figcaption>Screenshot at 40:55</figcaption></figure>
+<h2>Candle Closures: Validating Structure Breaks &amp; Reversals</h2>
+<h3>Core Rule</h3>
+<blockquote><p><strong>Key Rule:</strong> No candle <strong>closure</strong> above a structural level → <strong>do not buy</strong>. No candle <strong>closure</strong> beneath the level → <strong>do not sell</strong>. Until a confirmed body close is seen, treat the move as <strong>consolidation</strong> or <strong>unconfirmed reversal</strong>—never as a trend continuation signal.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0199_00-41-06.png" alt="Screenshot at 41:05" loading="lazy"><figcaption>Screenshot at 41:05</figcaption></figure>
+<h3>Wick vs. Body – What It Actually Means</h3>
+<table><thead><tr>
+<th>Market Action</th>
+<th>Interpretation</th>
+<th>Trade Implication</th>
+</tr></thead><tbody>
+<tr>
+<td>Candle <strong>body</strong> closes above a prior high</td>
+<td>Structural break confirmed → new uptrend likely</td>
+<td>Eligible to buy pullbacks</td>
+</tr>
+<tr>
+<td>Only a <strong>wick</strong> pokes above the high (no closure)</td>
+<td><strong>Sweep of liquidity</strong> (high/low), not a structural break</td>
+<td>Do <strong>not</strong> enter; expect sharp reversal</td>
+</tr>
+<tr>
+<td>Candle <strong>body</strong> closes below a prior low</td>
+<td>Structural break confirmed → new downtrend likely</td>
+<td>Eligible to sell rallies</td>
+</tr>
+<tr>
+<td>Only a <strong>wick</strong> pokes below the low</td>
+<td>Sweep of downside liquidity</td>
+<td>Do <strong>not</strong> enter; expect bounce</td>
+</tr>
+</tbody></table>
+<h3>Practical Example (from the chart)</h3>
+<ul>
+<li>Price pushed above a prior high → <strong>no closure</strong>, only wicks → market then produced a <strong>sharp reversal</strong> to the downside.</li>
+<li>Had a body closed above that level, buying pullbacks would have been justified.</li>
+<li>Because only wicks appeared, the move is classified as a <strong>liquidity sweep</strong>, not a confirmed trend continuation.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0200_00-41-11.png" alt="Screenshot at 41:10" loading="lazy"><figcaption>Screenshot at 41:10</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0201_00-41-46.png" alt="Screenshot at 41:45" loading="lazy"><figcaption>Screenshot at 41:45</figcaption></figure>
+<h3>Common Trap</h3>
+<blockquote><p><strong>Key Rule:</strong> Trusting a wick as a &quot;break of structure&quot; leads to repeated losses. <strong>Always wait for a candle body close</strong> before treating a level as broken. If you act on wicks, you will be stopped out frequently.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0202_00-41-54.png" alt="Screenshot at 41:53" loading="lazy"><figcaption>Screenshot at 41:53</figcaption></figure>
+<hr>
+<h2>Supply and Demand – Introducing the Concept</h2>
+<h3>Why It Matters</h3>
+<p>The <strong>simplest way to trade market structure</strong> is through the <strong>Supply and Demand</strong> framework. It converts structural observations (higher highs / higher lows, breaks of structure) into actionable entry zones.</p>
+<h3>Demand Zone (Buy Side)</h3>
+<ul>
+<li>In an <strong>uptrending</strong> market (HH / HL sequence), the market alternates between <strong>impulse moves up</strong> and <strong>bearish corrective moves</strong>.</li>
+<li>When a corrective move <strong>bottoms out</strong>, that bottom area is called a <strong>Demand Zone</strong>.</li>
+</ul>
+<blockquote><p><strong>Definition:</strong> A <strong>Demand Zone</strong> is an area where <strong>significant buying</strong> took place—typically a short consolidation or sideways pause <em>before</em> a large upside impulse.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0203_00-42-28.png" alt="Screenshot at 42:27" loading="lazy"><figcaption>Screenshot at 42:27</figcaption></figure>
+<h3>Why Impulses Happen</h3>
+<ul>
+<li>A large upward impulse that breaks into <strong>new highs</strong> is driven by <strong>institutional buying</strong> (banks, trading firms placing sizeable orders).</li>
+<li>More participants wanting to buy → sellers must raise their ask prices → price rises.</li>
+<li>&quot;More people want to buy&quot; is equivalent to saying <strong>demand for the asset is high</strong>.</li>
+</ul>
+<h3>The Discount / Re-entry Principle</h3>
+<ul>
+<li>After the impulse, price corrects and temporarily consolidates (the demand zone).</li>
+<li>When price later <strong>returns to that demand zone</strong>, the level acts as a <strong>discount</strong> relative to the post-impulse high.</li>
+<li>Because the zone previously proved itself as a spot where large buying absorbed selling, a retest makes further buying likely.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0204_00-43-22.png" alt="Screenshot at 43:20" loading="lazy"><figcaption>Screenshot at 43:20</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> If a level is proven to be a good buying price (discount after an impulse), when the market <strong>revisits that level</strong> you expect renewed buying pressure. Think of it as: <em>&quot;It was cheap, it got expensive, it&#x27;s cheap again → buy.&quot;</em></p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0205_00-43-47.png" alt="Screenshot at 43:46" loading="lazy"><figcaption>Screenshot at 43:46</figcaption></figure>
+<h3>Supply Zone (Sell Side)</h3>
+<ul>
+<li>The <strong>mirror</strong> of a demand zone: in a <strong>downtrend</strong>, when a bullish corrective move <strong>tops out</strong> before a large downside impulse, that top forms a <strong>Supply Zone</strong>.</li>
+<li>Returning to that supply zone is analogous to returning to a &quot;premium&quot; price → expect renewed selling.</li>
+<li><em>(Detailed supply-zone construction continues in the next segment.)</em></li>
+</ul>
+<h2>Supply Zones</h2>
+<ul>
+<li><strong>Supply Zone:</strong> A price level where institutions are injecting significant amounts of sell-side liquidity into the market.</li>
+<li>Treated as a <strong>premium price to sell</strong> because:</li>
+<li>If you hold a long position, selling at a higher price maximises profit.</li>
+<li>If you are looking to open a short, a higher entry gives a better risk-to-reward structure.</li>
+<li>The supply version mirrors the demand version of the impulse → correction → retest cycle, but in the opposite direction.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0206_00-43-52.png" alt="Screenshot at 43:50" loading="lazy"><figcaption>Screenshot at 43:50</figcaption></figure>
+<h2>Demand Zones</h2>
+<ul>
+<li><strong>Demand Zone:</strong> A price level where institutions absorb sell-side liquidity and push price higher (the &quot;buy&quot; side of the equation).</li>
+</ul>
+<h3>Typical Candlestick Pattern</h3>
+<ol>
+<li><strong>Impulse</strong> – Price pushes away from the demand zone.</li>
+<li><strong>Correction / Retest</strong> – Price pulls back into the zone.</li>
+<li><strong>Next Impulse</strong> – Price pushes away again, establishing a new high.</li>
+</ol>
+<blockquote><p><strong>Note:</strong> The retest does not always occur. Price can simply &quot;run away&quot; from the zone without a pullback, in which case the trade is missed. The impulse–correction–retest sequence is nonetheless the simplest and most effective way to trade the trend using market structure.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0207_00-44-17.png" alt="Screenshot at 44:15" loading="lazy"><figcaption>Screenshot at 44:15</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0208_00-44-30.png" alt="Screenshot at 44:28" loading="lazy"><figcaption>Screenshot at 44:28</figcaption></figure>
+<h2>Core Trading Rule</h2>
+<blockquote><p><strong>Key Rule:</strong> Trade <strong>demand zones only in uptrends</strong> and <strong>supply zones only in downtrends.</strong> Do the opposite (sell supply in a downtrend; buy demand in an uptrend). The logic is identical to the demand example, but with the direction reversed.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0209_00-45-15.png" alt="Screenshot at 45:14" loading="lazy"><figcaption>Screenshot at 45:14</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_010_00-45-22.png" alt="Screenshot at 45:20" loading="lazy"><figcaption>Screenshot at 45:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0211_00-45-28.png" alt="Screenshot at 45:26" loading="lazy"><figcaption>Screenshot at 45:26</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0212_00-45-30.png" alt="Screenshot at 45:28" loading="lazy"><figcaption>Screenshot at 45:28</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0213_00-45-38.png" alt="Screenshot at 45:36" loading="lazy"><figcaption>Screenshot at 45:36</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0214_00-45-43.png" alt="Screenshot at 45:41" loading="lazy"><figcaption>Screenshot at 45:41</figcaption></figure>
+<h2>Entry Mechanics – Demand Zone (Uptrend)</h2>
+<table><thead><tr>
+<th>Element</th>
+<th>Placement</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Entry</strong></td>
+<td>At the top of the retested demand zone</td>
+</tr>
+<tr>
+<td><strong>Stop-Loss</strong></td>
+<td>Beneath the low of the demand zone</td>
+</tr>
+<tr>
+<td><strong>Target</strong></td>
+<td>The next higher structure (new high expected while the uptrend remains intact)</td>
+</tr>
+</tbody></table>
+<p>Because the uptrend is intact, the probability favours continuation to new highs. The same logic applies to supply zones in a downtrend, with entry, stop, and target mirrored.</p>
+<h2>Real-Chart Example: NZD/JPY – 15-Minute Downtrend</h2>
+<ul>
+<li><strong>Instrument / TF:</strong> NZD/JPY, 15-minute (the method is time-frame agnostic).</li>
+<li><strong>Structure observed:</strong></li>
+</ul>
+<ol>
+<li>High → Lower Low → Lower High → Lower Low → Lower High → further push lower.</li>
+<li>Confirmed <strong>downtrending move</strong> (lower highs and lower lows throughout).</li>
+</ol>
+<p>The downward breakup was initiated from a <strong>supply zone</strong>.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0215_00-45-44.png" alt="Screenshot at 45:43" loading="lazy"><figcaption>Screenshot at 45:43</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0216_00-45-57.png" alt="Screenshot at 45:56" loading="lazy"><figcaption>Screenshot at 45:56</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0217_00-46-02.png" alt="Screenshot at 46:01" loading="lazy"><figcaption>Screenshot at 46:01</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0218_00-46-06.png" alt="Screenshot at 46:05" loading="lazy"><figcaption>Screenshot at 46:05</figcaption></figure>
+<h3>Plotting a Supply Zone</h3>
+<blockquote><p><strong>Definition:</strong> The supply zone is the <strong>last candle before the impulse that contains a bearish imbalance</strong> (i.e., the final consolidation/quiet candle immediately preceding the aggressive down-move).</p></blockquote>
+<p>Step-by-step identification:</p>
+<ol>
+<li>Locate the impulse candle (the large, imbalanced bearish move).</li>
+<li>Look one candle to the <strong>left</strong> (earlier in time).</li>
+<li>That preceding candle—often a small-bodied or neutral &quot;gray&quot; candle—marks the <strong>top of the supply zone</strong>.</li>
+<li>Draw a horizontal zone at that candle&#x27;s high/low area.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0219_00-46-31.png" alt="Screenshot at 46:19" loading="lazy"><figcaption>Screenshot at 46:19</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0220_00-46-35.png" alt="Screenshot at 46:33" loading="lazy"><figcaption>Screenshot at 46:33</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0221_00-46-37.png" alt="Screenshot at 46:36" loading="lazy"><figcaption>Screenshot at 46:36</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0222_00-46-48.png" alt="Screenshot at 46:46" loading="lazy"><figcaption>Screenshot at 46:46</figcaption></figure>
+<blockquote><p><strong>Common Trap:</strong> Mistaking a mid-impulse candle for the &quot;last candle before the impulse.&quot; Always confirm that the chosen candle has <strong>no internal imbalance</strong> (no large wick or body driving price away) and sits immediately before the first imbalanced candle of the move.</p></blockquote>
+<h2>Supply Zone Identification</h2>
+<p>A <strong>supply zone</strong> is the <strong>last candle printed immediately before a downside impulse that broke structure</strong>. This candle marks where sellers gained control and initiated a structural break.</p>
+<ul>
+<li>If you had sold into that supply zone, you would have captured the full impulsive move downward.</li>
+<li>The zone is confirmed by the subsequent <strong>impulse</strong> (not a correction) that breaks a prior low.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0223_00-46-57.png" alt="Screenshot at 46:55" loading="lazy"><figcaption>Screenshot at 46:55</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0224_00-47-03.png" alt="Screenshot at 47:01" loading="lazy"><figcaption>Screenshot at 47:01</figcaption></figure>
+<h2>Imbalance: Definition and Mechanism</h2>
+<h3>Definition</h3>
+<p>An <strong>imbalance</strong> is simply an <strong>open candle range</strong> — a price zone where <strong>no wick or candle body traded through</strong>. It represents an unfilled gap between the extreme of one move and the supply/demand zone.</p>
+<blockquote><p><strong>Key Rule:</strong> If a wick or body <em>fills</em> the zone, the imbalance is resolved (balanced), and the zone is no longer of interest. Only <strong>unfilled</strong> open ranges remain active.</p></blockquote>
+<h3>How Imbalance Acts on Price</h3>
+<ul>
+<li>An unfilled gap creates a <strong>draw</strong> — price is pulled toward that open range like a magnet.</li>
+<li>The imbalance makes the supply zone a <strong>level of interest</strong> because the market &quot;owes&quot; a revisit to fill that gap.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0225_00-47-05.png" alt="Screenshot at 47:03" loading="lazy"><figcaption>Screenshot at 47:03</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0226_00-47-10.png" alt="Screenshot at 47:08" loading="lazy"><figcaption>Screenshot at 47:08</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0227_00-47-13.png" alt="Screenshot at 47:11" loading="lazy"><figcaption>Screenshot at 47:11</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0228_00-47-51.png" alt="Screenshot at 47:49" loading="lazy"><figcaption>Screenshot at 47:49</figcaption></figure>
+<h3>Identifying an Imbalance on the Supply Zone</h3>
+<ol>
+<li>Locate the supply zone (last candle before the impulse).</li>
+<li>Check the wicks of the candles that moved toward the zone.</li>
+<li>If the wicks <strong>stop short</strong> of the zone&#x27;s range → <strong>imbalance exists</strong> → zone is a level of interest.</li>
+<li>If a wick <strong>traded into</strong> the zone → <strong>efficiency/balance</strong> → zone is irrelevant.</li>
+</ol>
+<h2>Filtering Irrelevant Supply Zones</h2>
+<p>Not every &quot;last candle before an impulse&quot; qualifies as a tradeable supply zone. Apply these filters:</p>
+<table><thead><tr>
+<th>Condition</th>
+<th>Imbalance?</th>
+<th>Tradeable?</th>
+</tr></thead><tbody>
+<tr>
+<td>Wick of prior move <strong>fills</strong> the zone</td>
+<td>No (balanced)</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Zone was <strong>already hit</strong> by price in a prior correction</td>
+<td>No (filled)</td>
+<td>No — the trade opportunity has passed</td>
+</tr>
+<tr>
+<td>Open range <strong>still exists</strong> between wick and zone</td>
+<td>Yes</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>Zone was filled later in the same leg</td>
+<td>No (now balanced)</td>
+<td>No</td>
+</tr>
+</tbody></table>
+<blockquote><p><strong>Key Rule:</strong> Only the <strong>last unfilled imbalance</strong> in the current leg of price action remains a valid level of interest. Older zones that have been touched or filled are irrelevant.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0229_00-48-12.png" alt="Screenshot at 48:11" loading="lazy"><figcaption>Screenshot at 48:11</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0230_00-48-29.png" alt="Screenshot at 48:27" loading="lazy"><figcaption>Screenshot at 48:27</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0231_00-48-32.png" alt="Screenshot at 48:30" loading="lazy"><figcaption>Screenshot at 48:30</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0232_00-48-33.png" alt="Screenshot at 48:32" loading="lazy"><figcaption>Screenshot at 48:32</figcaption></figure>
+<h2>Trade Setup: Selling at an Imbalanced Supply Zone</h2>
+<h3>Prerequisites (Bullish-to-Bearish Context)</h3>
+<ul>
+<li>The market has a clearly mapped <strong>downtrend</strong>: correction → impulse → correction → impulse (lower highs and lower lows).</li>
+<li>The supply zone is the <strong>last candle before the most recent downside impulse</strong> that broke structure.</li>
+<li>An <strong>imbalance (open range)</strong> still exists between the preceding wicks and the zone.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0233_00-48-43.png" alt="Screenshot at 48:42" loading="lazy"><figcaption>Screenshot at 48:42</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0234_00-48-47.png" alt="Screenshot at 48:46" loading="lazy"><figcaption>Screenshot at 48:46</figcaption></figure>
+<h3>Entry / Stop / Target</h3>
+<ol>
+<li><strong>Entry:</strong> Sell into the imbalanced supply zone as price retraces into it.</li>
+<li><strong>Stop Loss:</strong> Place above the relevant <strong>swing highs</strong> (the highs printed during the correction leg leading into the impulse). If price pushes above those highs, the bearish thesis is invalidated.</li>
+<li><strong>Target (simple):</strong> The <strong>most recent low</strong> printed in the market (the low of the last impulse). For a more aggressive pro-trend extension, you can project beyond that low, but the baseline target is the existing low.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0235_00-48-53.png" alt="Screenshot at 48:52" loading="lazy"><figcaption>Screenshot at 48:52</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0236_00-48-58.png" alt="Screenshot at 48:57" loading="lazy"><figcaption>Screenshot at 48:57</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0237_00-49-11.png" alt="Screenshot at 49:09" loading="lazy"><figcaption>Screenshot at 49:09</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0238_00-49-27.png" alt="Screenshot at 49:26" loading="lazy"><figcaption>Screenshot at 49:26</figcaption></figure>
+<h3>Common Trap</h3>
+<ul>
+<li><strong>Chasing a filled zone.</strong> A supply zone that has already been revisited (wick touched or candle printed inside it) no longer holds an open range. There is no imbalance → no magnet effect → no reason to focus on it. Wait for the <em>next</em> unfilled imbalance to form.</li>
+</ul>
+<h2>Expected Market Behavior After Entry</h2>
+<p>The typical sequence following a successful sell at an imbalanced supply zone:</p>
+<ol>
+<li>Price <strong>retraces up</strong> into the supply zone (the magnet pull).</li>
+<li>Price <strong>reverses</strong> at the zone, forming a new lower high.</li>
+<li>Price <strong>impulses downward</strong>, breaking the prior low and printing a <strong>new low</strong>.</li>
+<li>The new low opens the door to the <strong>next supply/demand opportunity</strong> in the sequence.</li>
+</ol>
+<blockquote><p><strong>Key Rule:</strong> Remain <strong>bearish</strong> as long as price does not push above the swing highs that served as your stop-loss reference. A break above those highs invalidates the setup.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0239_00-49-39.png" alt="Screenshot at 49:38" loading="lazy"><figcaption>Screenshot at 49:38</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0240_00-49-45.png" alt="Screenshot at 49:44" loading="lazy"><figcaption>Screenshot at 49:44</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0241_00-49-50.png" alt="Screenshot at 49:48" loading="lazy"><figcaption>Screenshot at 49:48</figcaption></figure>
+<h2>Sell Setup at Supply – Outcome &amp; Risk/Reward Logic</h2>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0242_00-49-55.png" alt="Screenshot at 49:54" loading="lazy"><figcaption>Screenshot at 49:54</figcaption></figure>
+<p>After an impulse down, the <strong>sell entry zone</strong> is identified at the <strong>last candle before the impulse</strong> (i.e., the supply level the market pushed down from).</p>
+<h3>Setup Parameters</h3>
+<ul>
+<li><strong>Entry:</strong> Supply level (last up-candle before the impulse down)</li>
+<li><strong>Target:</strong> Swing low formed by the impulse</li>
+<li><strong>Logic:</strong> Market returns to supply → look to sell</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0243_00-50-06.png" alt="Screenshot at 50:04" loading="lazy"><figcaption>Screenshot at 50:04</figcaption></figure>
+<h3>Outcome in This Example</h3>
+<p>The market returned to supply but <strong>did not sell off</strong> → the trade went for a loss (−1%).</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0244_00-50-19.png" alt="Screenshot at 50:17" loading="lazy"><figcaption>Screenshot at 50:17</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> A single losing trade does not negate the system. When paired with the prior winning trade (+3.94%), the <strong>net result over two positions is +2.94% at a 50% win rate</strong>. Trend trading systems profit from asymmetric R:R, not from a high win rate.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0245_00-50-36.png" alt="Screenshot at 50:34" loading="lazy"><figcaption>Screenshot at 50:34</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0246_00-50-54.png" alt="Screenshot at 50:52" loading="lazy"><figcaption>Screenshot at 50:52</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0247_00-50-56.png" alt="Screenshot at 50:54" loading="lazy"><figcaption>Screenshot at 50:54</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0248_00-51-01.png" alt="Screenshot at 50:59" loading="lazy"><figcaption>Screenshot at 50:59</figcaption></figure>
+<hr>
+<h2>Structure Shift: Down → Up</h2>
+<h3>The Break of Structure (BOS)</h3>
+<p>Despite the losing sell trade, the market subsequently <strong>broke structure (BOS) above a previous structural high</strong>. This single event re-shifts the overall structure from <strong>downtrend to uptrend</strong>.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0250_00-51-18.png" alt="Screenshot at 51:17" loading="lazy"><figcaption>Screenshot at 51:17</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0251_00-51-23.png" alt="Screenshot at 51:21" loading="lazy"><figcaption>Screenshot at 51:21</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0252_00-51-24.png" alt="Screenshot at 51:22" loading="lazy"><figcaption>Screenshot at 51:22</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0253_00-51-27.png" alt="Screenshot at 51:26" loading="lazy"><figcaption>Screenshot at 51:26</figcaption></figure>
+<h3>Mapping the New Trend</h3>
+<p>After the BOS, the internal structure follows the standard <strong>impulse–correction</strong> sequence:</p>
+<ol>
+<li>Impulse</li>
+<li>Correction</li>
+<li>Impulse</li>
+<li>Correction</li>
+<li>Impulse</li>
+<li>Correction</li>
+<li><strong>New impulse → Higher High</strong></li>
+</ol>
+<p>The higher high confirms the market is likely <strong>changing directional bias</strong>.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0254_00-51-53.png" alt="Screenshot at 51:52" loading="lazy"><figcaption>Screenshot at 51:52</figcaption></figure>
+<hr>
+<h2>Buy Setup at Demand (Post-Reversal)</h2>
+<h3>Critical Pivot: The Key Low</h3>
+<p>The <strong>low formed before the final impulse</strong> is the pivot to watch:</p>
+<ul>
+<li><strong>If price breaks below this low</strong> → structure reverts to downtrend; no long bias.</li>
+<li><strong>If price holds above this low</strong> → uptrend intact; look for <strong>buy</strong> moves.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0255_00-52-01.png" alt="Screenshot at 52:00" loading="lazy"><figcaption>Screenshot at 52:00</figcaption></figure>
+<h3>Identifying the Demand Zone</h3>
+<p>The <strong>demand zone</strong> is the <strong>last candle before the impulse</strong> that produced the BOS higher high.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0256_00-52-15.png" alt="Screenshot at 52:13" loading="lazy"><figcaption>Screenshot at 52:13</figcaption></figure>
+<h3>Trade Parameters</h3>
+<table><thead><tr>
+<th>Element</th>
+<th>Placement</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Entry</strong></td>
+<td>Demand zone (last up-candle before the impulse)</td>
+</tr>
+<tr>
+<td><strong>Stop Loss</strong></td>
+<td>Below the key low (the pivot identified above)</td>
+</tr>
+<tr>
+<td><strong>Primary Target</strong></td>
+<td>Newly formed higher high</td>
+</tr>
+<tr>
+<td><strong>Extended Target</strong></td>
+<td>Retake of the prior structural high (standard trend-continuation pattern)</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0257_00-52-25.png" alt="Screenshot at 52:20" loading="lazy"><figcaption>Screenshot at 52:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0258_00-52-28.png" alt="Screenshot at 52:26" loading="lazy"><figcaption>Screenshot at 52:26</figcaption></figure>
+<h3>Trend-Reversal Pattern Reference</h3>
+<p>The completed reversal follows the sequence:</p>
+<blockquote><p><strong>Low → Lower Low → Lower High → Higher High</strong></p></blockquote>
+<p>Once this sequence is confirmed, the expectation shifts to:</p>
+<blockquote><p><strong>Higher Low → Higher High</strong> (trend continuation in the new direction)</p></blockquote>
+<p>The &quot;no-brainer&quot; trade is the long at demand targeting the next higher high, with the stop protected below the key low.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0259_00-52-34.png" alt="Screenshot at 52:32" loading="lazy"><figcaption>Screenshot at 52:32</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0260_00-52-35.png" alt="Screenshot at 52:34" loading="lazy"><figcaption>Screenshot at 52:34</figcaption></figure>
+<h2>Trade Execution at Supply &amp; Demand Zones</h2>
+<h3>Triggering a Trade in Demand</h3>
+<ul>
+<li>After identifying <strong>internal structure</strong> where the market is consolidating (not doing much), price drops into a <strong>demand zone</strong>.</li>
+<li>The trade is triggered at the point where price first enters the demand area.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0261_00-52-58.png" alt="Screenshot at 52:57" loading="lazy"><figcaption>Screenshot at 52:57</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0262_00-53-02.png" alt="Screenshot at 53:01" loading="lazy"><figcaption>Screenshot at 53:01</figcaption></figure>
+<h3>Two Possible Outcomes (Asymmetric Advantage)</h3>
+<table><thead><tr>
+<th>Outcome</th>
+<th>What Happens</th>
+<th>Your Position</th>
+</tr></thead><tbody>
+<tr>
+<td>Price rises from demand</td>
+<td>You are in profit on the long</td>
+<td><strong>Win</strong></td>
+</tr>
+<tr>
+<td>Price breaks below demand</td>
+<td>Trend shifts; a new <strong>sell</strong> setup forms at the next supply zone</td>
+<td><strong>New opportunity</strong>, not a loss</td>
+</tr>
+</tbody></table>
+<blockquote><p><strong>Key Rule:</strong> The goal of trend trading is <strong>not</strong> to be right every time. The goal is <strong>positive risk/reward</strong> and <strong>positive expectancy</strong>. You can be wrong on 50–60 % of trades and still be profitable if winners are considerably larger than losers.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0263_00-53-15.png" alt="Screenshot at 53:13" loading="lazy"><figcaption>Screenshot at 53:13</figcaption></figure>
+<h3>Worked Example – Three-Position Summary</h3>
+<table><thead><tr>
+<th>Metric</th>
+<th>Value</th>
+</tr></thead><tbody>
+<tr>
+<td>Risk per trade</td>
+<td>1 %</td>
+</tr>
+<tr>
+<td>Two winners</td>
+<td>5.42 % and 2.94 %</td>
+</tr>
+<tr>
+<td>One loss</td>
+<td>small relative to wins</td>
+</tr>
+<tr>
+<td>Win rate</td>
+<td>~66 % (2 of 3)</td>
+</tr>
+<tr>
+<td>Net return over 3 positions</td>
+<td><strong>≈ 8.3 %</strong></td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0264_00-53-25.png" alt="Screenshot at 53:24" loading="lazy"><figcaption>Screenshot at 53:24</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0265_00-53-39.png" alt="Screenshot at 53:38" loading="lazy"><figcaption>Screenshot at 53:38</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0266_00-53-42.png" alt="Screenshot at 53:40" loading="lazy"><figcaption>Screenshot at 53:40</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0267_00-54-04.png" alt="Screenshot at 53:53" loading="lazy"><figcaption>Screenshot at 53:53</figcaption></figure>
+<blockquote><p>This simple <strong>supply-and-demand + market-structure</strong> method converts theory into executable trades with a modest win rate but strong expectancy.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0268_00-54-10.png" alt="Screenshot at 54:05" loading="lazy"><figcaption>Screenshot at 54:05</figcaption></figure>
+<hr>
+<h2>Standard Confirmation Entry</h2>
+<h3>Why Confirmation Exists</h3>
+<ul>
+<li>Some traders feel nervous placing limit orders directly on supply/demand zones.</li>
+<li>When multiple zones are in play, it is unclear which one will drive the next significant move.</li>
+<li>A <strong>standard confirmation entry</strong> removes that ambiguity by waiting for a structural signal before executing.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0269_00-54-13.png" alt="Screenshot at 54:12" loading="lazy"><figcaption>Screenshot at 54:12</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0270_00-54-21.png" alt="Screenshot at 54:20" loading="lazy"><figcaption>Screenshot at 54:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0271_00-54-23.png" alt="Screenshot at 54:22" loading="lazy"><figcaption>Screenshot at 54:22</figcaption></figure>
+<h3>Definition</h3>
+<blockquote><p><strong>Standard Confirmation Entry:</strong> A <strong>price-structure reversal</strong> that occurs on a <strong>smaller time frame</strong> than the one on which you identified your supply/demand idea.</p></blockquote>
+<h3>Downtrend Sell Example (Step-by-Step)</h3>
+<ol>
+<li><strong>Identify the trend:</strong> Clear downtrend → a <strong>lower high</strong> has been formed.</li>
+<li><strong>Impulse move:</strong> Price pushes down with a large impulse into a <strong>new lower low</strong> (enters a demand/supply zone).</li>
+<li><strong>Break-level check:</strong> If the most recent high breaks, the market shifts back into an uptrend (bullish impulse). While price stays <strong>below</strong> that high, a new <strong>lower high</strong> is forming → favourable for selling.</li>
+<li><strong>Base trade (no confirmation):</strong> Sell the supply zone; stop-loss above the high; target at the recent low.</li>
+<li><strong>Confirmation trade:</strong> Wait for the smaller-time-frame structure to reverse (break of structure) before entering at the zone.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0272_00-54-37.png" alt="Screenshot at 54:35" loading="lazy"><figcaption>Screenshot at 54:35</figcaption></figure>
+<h3>The Confirmation Pattern on a Smaller Time Frame</h3>
+<ul>
+<li>Price was making <strong>higher highs and higher lows</strong> (short-term up-structure).</li>
+<li>Structure <strong>breaks down</strong> into a <strong>lower low</strong>.</li>
+<li>Once the break is confirmed, you place the sell order at the <strong>supply zone</strong> above, expecting price to return to that level before the larger downtrend resumes.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0273_00-55-12.png" alt="Screenshot at 55:10" loading="lazy"><figcaption>Screenshot at 55:10</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0274_00-55-23.png" alt="Screenshot at 55:22" loading="lazy"><figcaption>Screenshot at 55:22</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0275_00-55-26.png" alt="Screenshot at 55:24" loading="lazy"><figcaption>Screenshot at 55:24</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0276_00-55-39.png" alt="Screenshot at 55:38" loading="lazy"><figcaption>Screenshot at 55:38</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0277_00-55-41.png" alt="Screenshot at 55:40" loading="lazy"><figcaption>Screenshot at 55:40</figcaption></figure>
+<h3>Common Trap</h3>
+<ul>
+<li><strong>Skipping the zone:</strong> If you do not have a valid supply/demand zone on your preparation-time-frame chart, a smaller-time-frame reversal alone is <strong>not</strong> a sufficient reason to trade. The confirmation must align with a pre-identified zone.</li>
+</ul>
+<h2>Confirmation Entries Within Supply &amp; Demand Zones</h2>
+<p>The core idea: when price reaches a <strong>supply or demand zone</strong> on your working time frame, you don&#x27;t trade blindly. Instead, you drop to a <strong>lower time frame (LTF)</strong> and wait for a structural confirmation (a break of structure) before entering. This &quot;double confirmation&quot; — HTF zone + LTF structure shift — maximises probability and lets you execute with confidence.</p>
+<h3>Step-by-Step Setup (Sell Example)</h3>
+<ol>
+<li><strong>Identify the zone on the HTF.</strong> A sell scenario means price has pushed up into a <strong>supply zone</strong>. If price tags that zone, you have good odds of a downward move.</li>
+<li><strong>Drop to the LTF</strong> (e.g., 5-minute) <em>after</em> price has reached the supply zone.</li>
+<li><strong>Watch for a lower-time-frame break of structure (BOS).</strong> In this example the LTF sequence was:</li>
+</ol>
+<ul>
+<li>Push up → pullback (higher low) → push up to higher high → pullback to lower low → <strong>candle closes beneath the previous higher low</strong> → LTF BOS confirmed.</li>
+</ul>
+<ol>
+<li><strong>Recognise the &quot;trend within a trend.&quot;</strong> The HTF shows an overall <strong>downtrend</strong>, but the LTF had its own short-lived <strong>uptrend</strong>. You wait for that LTF uptrend to <em>shift</em> into a downtrend. When both time frames point the same direction you have <strong>HTF + LTF agreement</strong>, which gives the best odds in the trade.</li>
+<li><strong>Pinpoint the entry zone with imbalance.</strong> Look for the last sideways candle immediately before the LTF impulse down (the &quot;blue candle&quot;). Its wick still carries <strong>imbalance</strong>, marking your area of interest.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0278_00-56-00.png" alt="Screenshot at 55:58" loading="lazy"><figcaption>Screenshot at 55:58</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0279_00-56-01.png" alt="Screenshot at 56:00" loading="lazy"><figcaption>Screenshot at 56:00</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0280_00-56-07.png" alt="Screenshot at 56:07" loading="lazy"><figcaption>Screenshot at 56:07</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0281_00-56-22.png" alt="Screenshot at 56:22" loading="lazy"><figcaption>Screenshot at 56:22</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0282_00-56-36.png" alt="Screenshot at 56:36" loading="lazy"><figcaption>Screenshot at 56:36</figcaption></figure>
+<h3>Entry, Stop, and Target Placement</h3>
+<table><thead><tr>
+<th>Element</th>
+<th>Detail</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Entry</strong></td>
+<td>Top of the smaller corrective (LTF) move, <em>after</em> the LTF BOS has already occurred.</td>
+</tr>
+<tr>
+<td><strong>Stop-loss</strong></td>
+<td>Aggressive: just above the swing high of the blue imbalance candle. Conservative: above the <strong>HTF structure high</strong> for extra safety.</td>
+</tr>
+<tr>
+<td><strong>Target</strong></td>
+<td>The HTF low that was originally identified when you first mapped the supply zone.</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0288_00-57-08.png" alt="Screenshot at 57:08" loading="lazy"><figcaption>Screenshot at 57:08</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0289_00-57-18.png" alt="Screenshot at 57:18" loading="lazy"><figcaption>Screenshot at 57:18</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0290_00-57-24.png" alt="Screenshot at 57:24" loading="lazy"><figcaption>Screenshot at 57:24</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0291_00-57-30.png" alt="Screenshot at 57:30" loading="lazy"><figcaption>Screenshot at 57:30</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0292_00-57-32.png" alt="Screenshot at 57:32" loading="lazy"><figcaption>Screenshot at 57:32</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0293_00-57-49.png" alt="Screenshot at 57:49" loading="lazy"><figcaption>Screenshot at 57:49</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0294_00-58-02.png" alt="Screenshot at 58:02" loading="lazy"><figcaption>Screenshot at 58:02</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0295_00-58-04.png" alt="Screenshot at 58:04" loading="lazy"><figcaption>Screenshot at 58:04</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0296_00-58-06.png" alt="Screenshot at 58:06" loading="lazy"><figcaption>Screenshot at 58:06</figcaption></figure>
+<h3>Risk–Reward Snapshot</h3>
+<ul>
+<li><strong>Standard entry</strong> (top of LTF corrective move) → roughly <strong>5 %</strong> account return to target.</li>
+<li><strong>Refined entry</strong> (tighter stop, tighter zone) → <strong>10 %+</strong> return, described as a &quot;massive position.&quot;</li>
+</ul>
+<h3>HTF Confirmation Check</h3>
+<p>Before committing, scroll back up to the working time frame (10-minute in this example). The same pattern should be visible: higher, higher low, higher high, <strong>lower low</strong> → break underneath. You sell on the return to that level. This second confirmation is what makes the trade &quot;safe.&quot;</p>
+<h3>Real-Market Result</h3>
+<p>After the entry, price drove down from the zone and, although slowly, ground all the way to the target. The key takeaway: confirmation entries let you enter with a large <strong>bearish impulse</strong> already established on the HTF <em>and</em> a structural shift on the LTF, so you execute without second-guessing.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0298_00-58-13.png" alt="Screenshot at 58:13" loading="lazy"><figcaption>Screenshot at 58:13</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0299_00-58-25.png" alt="Screenshot at 58:25" loading="lazy"><figcaption>Screenshot at 58:25</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0300_00-58-35.png" alt="Screenshot at 58:35" loading="lazy"><figcaption>Screenshot at 58:35</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0301_00-58-38.png" alt="Screenshot at 58:38" loading="lazy"><figcaption>Screenshot at 58:38</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0302_00-58-41.png" alt="Screenshot at 58:41" loading="lazy"><figcaption>Screenshot at 58:41</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0303_00-58-43.png" alt="Screenshot at 58:43" loading="lazy"><figcaption>Screenshot at 58:43</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> Never take a supply/demand-zone trade on the HTF alone. Always drop one time frame lower and wait for a <strong>break of structure</strong> that confirms the directional shift <em>inside</em> the zone. HTF agreement + LTF structural break = highest-probability entry.</p></blockquote>
+<h2>Bearish Trade Setup – Corrective Move Supply Zone</h2>
+<h3>Setup Criteria</h3>
+<ul>
+<li><strong>Higher-time-frame signal:</strong> A corrective move into a <strong>supply zone</strong> (resistance) creates a sell opportunity.</li>
+<li><strong>Low-time-frame agreement:</strong> The impulse on the lower time frame shifts the market into a <strong>bearish structure</strong>, confirming the HTF bias.</li>
+<li><strong>Entry:</strong> Wait for a pullback (retracement) on the low time frame, then sell from that pullback.</li>
+<li><strong>Target &amp; Management:</strong> Target the next support level; take <strong>partial profits</strong>, move to <strong>break-even</strong>, or <strong>stop-trail</strong> along the way.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> A valid entry requires <strong>both</strong> the HTF supply/demand zone <strong>and</strong> the LTF structural shift to align before acting.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0304_00-59-08.png" alt="Screenshot at 59:07" loading="lazy"><figcaption>Screenshot at 59:07</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0305_00-59-10.png" alt="Screenshot at 59:09" loading="lazy"><figcaption>Screenshot at 59:09</figcaption></figure>
+<hr>
+<h2>Substructure &amp; Swing Structure (Trends Inside Trends)</h2>
+<h3>The Core Idea</h3>
+<p>Markets follow an <strong>impulse → correction</strong> format. When you change time frames, you see <strong>smaller trends nested inside larger ones</strong>—&quot;trends inside of trends.&quot; More candlesticks become available as you zoom in, revealing internal structure that is invisible on the higher time frame.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0306_00-59-12.png" alt="Screenshot at 59:11" loading="lazy"><figcaption>Screenshot at 59:11</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0307_00-59-14.png" alt="Screenshot at 59:12" loading="lazy"><figcaption>Screenshot at 59:12</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0308_00-59-16.png" alt="Screenshot at 59:15" loading="lazy"><figcaption>Screenshot at 59:15</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0309_00-59-18.png" alt="Screenshot at 59:17" loading="lazy"><figcaption>Screenshot at 59:17</figcaption></figure>
+<h3>Two Layers of Analysis</h3>
+<table><thead><tr>
+<th>Layer</th>
+<th>Definition</th>
+<th>Time-Frame Example (if 4H is primary)</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Swing Structure</strong></td>
+<td>The clear directional bias of the <strong>higher</strong> time frame you have already analyzed (e.g., a confirmed 4H uptrend).</td>
+<td>4H, 1H, 30 min</td>
+</tr>
+<tr>
+<td><strong>Substructure</strong></td>
+<td>The <strong>internal structure</strong> visible <em>inside</em> the corrective/pullback moves when you drop to a lower time frame.</td>
+<td>15 min, 5 min</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0310_00-59-22.png" alt="Screenshot at 59:21" loading="lazy"><figcaption>Screenshot at 59:21</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0311_00-59-25.png" alt="Screenshot at 59:23" loading="lazy"><figcaption>Screenshot at 59:23</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0312_00-59-33.png" alt="Screenshot at 59:31" loading="lazy"><figcaption>Screenshot at 59:31</figcaption></figure>
+<h3>Identifying Substructure in Practice</h3>
+<ol>
+<li><strong>Establish the swing structure</strong> on your primary time frame (e.g., 4H uptrend).</li>
+<li><strong>Zoom into the corrective/pullback legs</strong> of that swing structure on a lower time frame (e.g., 30 min).</li>
+<li><strong>Map the smaller trends</strong> within those pullbacks. In an uptrend swing structure, the corrective moves will contain <strong>smaller downtrends</strong> on the lower TF.</li>
+<li>These smaller trends are often invisible on the 4H (they may look like &quot;just a couple of candles pulling back&quot;) but become <strong>obvious, tradeable structures</strong> on the 30 min or below.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0316_01-00-04.png" alt="Screenshot at 01:00:02" loading="lazy"><figcaption>Screenshot at 01:00:02</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0317_01-00-25.png" alt="Screenshot at 01:00:24" loading="lazy"><figcaption>Screenshot at 01:00:24</figcaption></figure>
+<h3>Why Substructure Matters – New Trade Opportunities</h3>
+<ul>
+<li>You are <strong>not limited</strong> to only buying higher lows in an uptrend (or selling lower highs in a downtrend).</li>
+<li>You can <strong>trade <em>against</em> the swing direction</strong> by entering the smaller LTF trend inside a corrective move.</li>
+<li><em>Example:</em> In a 4H uptrend, the 30-min corrective pullback contains its own downtrend → <strong>sell down through that corrective leg</strong>, targeting the next demand zone before the 4H impulse resumes.</li>
+</ul>
+<blockquote><p><strong>Caution:</strong> Do <strong>not</strong> extend the counter-trend trade too far. The substructure trade is valid only <em>within</em> the corrective move; once the LTF structure shifts back in the swing direction, the opportunity has closed.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0318_01-00-50.png" alt="Screenshot at 01:00:49" loading="lazy"><figcaption>Screenshot at 01:00:49</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0319_01-01-04.png" alt="Screenshot at 01:01:03" loading="lazy"><figcaption>Screenshot at 01:01:03</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0320_01-01-16.png" alt="Screenshot at 01:01:15" loading="lazy"><figcaption>Screenshot at 01:01:15</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0321_01-01-31.png" alt="Screenshot at 01:01:30" loading="lazy"><figcaption>Screenshot at 01:01:30</figcaption></figure>
+<hr>
+<h2>Worked Example – XAUSD (Gold) on the 4H</h2>
+<p>The speaker transitions to a live-chart walkthrough using <strong>XAU/USD</strong> on the <strong>4-hour</strong> time frame to demonstrate how substructure setups appear in practice.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0322_01-01-33.png" alt="Screenshot at 01:01:32" loading="lazy"><figcaption>Screenshot at 01:01:32</figcaption></figure>
+<h2>4-Hour / 30-Minute Format &amp; Structure Shift</h2>
+<p>When analysing on the <strong>4-hour and 30-minute</strong> combined format, watch for the swing structure to shift direction:</p>
+<ul>
+<li><strong>Before the shift:</strong> Bearish structure (lower lows, lower highs).</li>
+<li><strong>The shift:</strong> A <strong>Break of Structure (BOS)</strong> occurs when price pushes through the previous lower high, converting the narrative to <strong>bullish</strong>.</li>
+<li><strong>Internal structure</strong> (the smaller swings below the key high) does <em>not</em> count as a confirmed break. The break is only validated once price takes out that swing high.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> All price action below the last significant high is <strong>internal structure</strong>. The break of structure is not confirmed until that high is taken out.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0322_01-01-57.png" alt="Screenshot at 01:01:55" loading="lazy"><figcaption>Screenshot at 01:01:55</figcaption></figure>
+<p>Once confirmed, the 4-hour timeframe is officially in an <strong>uptrend</strong>. The first impulse of this new trend is now in play. The expected sequence repeats: <strong>impulse → correction → impulse → correction</strong>, and so on.</p>
+<h2>Trading the Imbalanced Demand Zone</h2>
+<p>With the 4-hour in an uptrend, the next logical action:</p>
+<ol>
+<li>Identify the <strong>imbalanced demand zone</strong> (a low-liquidity, high-velocity area where price moved away quickly).</li>
+<li>Wait for price to <strong>pull back</strong> into that zone.</li>
+<li>Look for a <strong>buy entry</strong> at the pullback, aiming to &quot;buy higher&quot; on the next re-impulse.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0323_01-02-09.png" alt="Screenshot at 01:02:08" loading="lazy"><figcaption>Screenshot at 01:02:08</figcaption></figure>
+<h2>Substructure Trading (Lower Timeframe Within Higher Timeframe)</h2>
+<p>Even though the 4-hour is bullish, a trader may expect price to get lower <em>within</em> the range. <strong>Substructure trading</strong> is the framework for extracting that opportunity on a lower timeframe.</p>
+<h3>How It Works</h3>
+<table><thead><tr>
+<th>Step</th>
+<th>Detail</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Timeframe drop</strong></td>
+<td>Move from 4H to the <strong>30-minute</strong> chart.</td>
+</tr>
+<tr>
+<td><strong>Current state</strong></td>
+<td>Both 4H and 30M are up (higher highs &amp; higher lows).</td>
+</tr>
+<tr>
+<td><strong>Trigger</strong></td>
+<td>A <strong>30-minute break of structure</strong> to the downside (a higher low is taken out) changes the lower-timeframe narrative to bearish.</td>
+</tr>
+<tr>
+<td><strong>Action</strong></td>
+<td>Sell the 30-minute trend as if it were an <strong>isolated pair</strong>, treating it independently of the 4-hour.</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0324_01-02-45.png" alt="Screenshot at 01:02:44" loading="lazy"><figcaption>Screenshot at 01:02:44</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0325_01-02-48.png" alt="Screenshot at 01:02:46" loading="lazy"><figcaption>Screenshot at 01:02:46</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0326_01-02-50.png" alt="Screenshot at 01:02:48" loading="lazy"><figcaption>Screenshot at 01:02:48</figcaption></figure>
+<h3>Identifying the 30-Minute BOS</h3>
+<ul>
+<li>A <strong>higher low being broken</strong> on the 30-minute chart signals the shift.</li>
+<li>This opens the possibility of <strong>selling</strong> the 30-minute trend, even while the 4-hour remains bullish.</li>
+<li>The 30-minute trend carries the <strong>same analytical weight</strong> as the 4-hour trend on its own timeframe—nothing makes it &quot;less valuable.&quot;</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0327_01-03-04.png" alt="Screenshot at 01:03:02" loading="lazy"><figcaption>Screenshot at 01:03:02</figcaption></figure>
+<h2>The &quot;Don&#x27;t Push Too Far&quot; Rule</h2>
+<blockquote><p><strong>Key Rule:</strong> Substructure trades must stay <strong>within the confines of the last swing-structure move</strong> on the higher timeframe.</p></blockquote>
+<ul>
+<li>If the 4-hour swing move is <strong>up</strong>, do <strong>not</strong> sell past that swing low.</li>
+<li>The goal is to push price down into an <strong>area of demand</strong> (previously identified) and then re-enter long.</li>
+<li>Rationale: the market is more likely to <strong>trust the 4-hour</strong> than the 30-minute, meaning a resumption of the higher-timeframe uptrend is the higher-probability outcome. A new downtrend on the 4-hour is the <em>lower</em>-probability outcome.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0328_01-03-35.png" alt="Screenshot at 01:03:34" loading="lazy"><figcaption>Screenshot at 01:03:34</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0329_01-03-37.png" alt="Screenshot at 01:03:35" loading="lazy"><figcaption>Screenshot at 01:03:35</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0330_01-03-41.png" alt="Screenshot at 01:03:40" loading="lazy"><figcaption>Screenshot at 01:03:40</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0331_01-03-52.png" alt="Screenshot at 01:03:44" loading="lazy"><figcaption>Screenshot at 01:03:44</figcaption></figure>
+<h2>Sell-to-Buy Scenario</h2>
+<p>This is the practical expression of the &quot;don&#x27;t push too far&quot; rule:</p>
+<ol>
+<li><strong>Sell</strong> the 30-minute correction (the substructure downside move).</li>
+<li><strong>Buy</strong> once price reaches the 4-hour demand zone, resuming the higher-timeframe uptrend.</li>
+</ol>
+<p>The substructure trade creates a <strong>fresh, lower-risk entry</strong> compared to simply waiting for the 4-hour pullback to complete.</p>
+<blockquote><p><strong>Concept – &quot;Trends Inside of Trends&quot;:</strong> A higher-timeframe trend contains multiple lower-timeframe trends in the <em>opposite</em> direction. Substructure trading lets you capture those internal moves while respecting the outer swing-structure boundaries.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0332_01-04-06.png" alt="Screenshot at 01:04:05" loading="lazy"><figcaption>Screenshot at 01:04:05</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0333_01-04-22.png" alt="Screenshot at 01:04:20" loading="lazy"><figcaption>Screenshot at 01:04:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0334_01-04-28.png" alt="Screenshot at 01:04:24" loading="lazy"><figcaption>Screenshot at 01:04:24</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0335_01-04-30.png" alt="Screenshot at 01:04:26" loading="lazy"><figcaption>Screenshot at 01:04:26</figcaption></figure>
+<h2>Substructure Trading: Executing Within the Narrative</h2>
+<p>Once a larger <strong>narrative</strong> (e.g., &quot;wait for a corrective move, then buy the impulsive continuation&quot;) is established, you look for executable opportunities <em>inside</em> that structure. This section walks through a concrete short example.</p>
+<h3>Setup Identification</h3>
+<ul>
+<li>Market pushed <strong>down</strong> under a key level.</li>
+<li>Price pulled <strong>back up</strong> into that level.</li>
+<li><strong>No candle closure</strong> occurred below the level on the retest.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Without a confirmed closure through the level, you generally <strong>do not</strong> enter immediately on the first retest. The absence of closure means the impulsive move may still be in play.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0336_01-04-35.png" alt="Screenshot at 01:04:35" loading="lazy"><figcaption>Screenshot at 01:04:35</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0337_01-04-42.png" alt="Screenshot at 01:04:42" loading="lazy"><figcaption>Screenshot at 01:04:42</figcaption></figure>
+<h3>Validation: Waiting for a Significant Breakdown</h3>
+<p>Before selling, you need clear evidence that:</p>
+<ol>
+<li>The <strong>impulsive move</strong> has completed.</li>
+<li>The <strong>corrective move</strong> is beginning.</li>
+</ol>
+<ul>
+<li>A mere wick or thin break is insufficient for substructure trades.</li>
+<li>You want to see <strong>closures under the level</strong> and a more significant push into the range.</li>
+<li>Entering too early risks getting &quot;killed&quot; by the impulse continuing.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0338_01-04-55.png" alt="Screenshot at 01:04:55" loading="lazy"><figcaption>Screenshot at 01:04:55</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0339_01-05-07.png" alt="Screenshot at 01:05:07" loading="lazy"><figcaption>Screenshot at 01:05:07</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0340_01-05-20.png" alt="Screenshot at 01:05:20" loading="lazy"><figcaption>Screenshot at 01:05:20</figcaption></figure>
+<h3>Two Entry Approaches</h3>
+<table><thead><tr>
+<th></th>
+<th><strong>Entry 1 – Closure-Based Sell</strong></th>
+<th><strong>Entry 2 – New Supply Zone</strong></th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Trigger</strong></td>
+<td>Candle closes under the identified low</td>
+<td>A fresh <strong>supply zone</strong> forms; price pushes down and closes</td>
+</tr>
+<tr>
+<td><strong>Stop</strong></td>
+<td>Above the next swing high</td>
+<td>Above the supply zone</td>
+</tr>
+<tr>
+<td><strong>Target</strong></td>
+<td>Down to the lower demand zone (where you would later look for buys)</td>
+<td>Same lower demand zone</td>
+</tr>
+<tr>
+<td><strong>Cleanliness</strong></td>
+<td>Preferred – more direct</td>
+<td>Acceptable but &quot;a little messier&quot;</td>
+</tr>
+<tr>
+<td><strong>What happens next</strong></td>
+<td>Price pulls back, <strong>taps entry</strong> once more, then pushes to create lower lows</td>
+<td>Market taps the zone and continues lower</td>
+</tr>
+</tbody></table>
+<blockquote><p><strong>Key Rule:</strong> Entry 1 (sell on the confirmed closure under the low) is the <strong>cleaner, preferred</strong> setup. Entry 2 is valid but less precise.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0341_01-05-43.png" alt="Screenshot at 01:05:43" loading="lazy"><figcaption>Screenshot at 01:05:43</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0342_01-05-52.png" alt="Screenshot at 01:05:52" loading="lazy"><figcaption>Screenshot at 01:05:52</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0343_01-06-07.png" alt="Screenshot at 01:06:07" loading="lazy"><figcaption>Screenshot at 01:06:07</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0344_01-06-21.png" alt="Screenshot at 01:06:21" loading="lazy"><figcaption>Screenshot at 01:06:21</figcaption></figure>
+<h3>Trade Management &amp; Continuation</h3>
+<p>After entry:</p>
+<ol>
+<li>Price pulls back and <strong>taps the entry level</strong> a second time.</li>
+<li>You are now looking for <strong>continuation lower</strong> (the corrective move unfolding as expected).</li>
+<li>The second tap confirms the zone held; price then pushes down to create <strong>new, significant lows</strong>.</li>
+<li><strong>Action:</strong> Hold the position and monitor whether the trade will reach the higher-time-frame demand zone.</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0345_01-06-35.png" alt="Screenshot at 01:06:35" loading="lazy"><figcaption>Screenshot at 01:06:35</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0346_01-06-47.png" alt="Screenshot at 01:06:47" loading="lazy"><figcaption>Screenshot at 01:06:47</figcaption></figure>
+<h3>The Bigger Picture: Trades Within Trends</h3>
+<p>The <strong>substructure area</strong> (from the confirmed high down to the confirmed low) creates a self-contained swing that you can trade independently:</p>
+<ul>
+<li><strong>Big-picture narrative:</strong> Wait for the corrective move → buy the next impulsive continuation of the swing structure.</li>
+<li><strong>Substructure trade:</strong> Confirm the <strong>change in trend</strong> inside that swing → sell the corrective leg → target the next support.</li>
+<li>This produces <strong>&quot;trades inside of trends&quot;</strong> – smaller, faster opportunities that align with and are validated by the larger structure.</li>
+</ul>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0347_01-06-52.png" alt="Screenshot at 01:06:52" loading="lazy"><figcaption>Screenshot at 01:06:52</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0348_01-07-09.png" alt="Screenshot at 01:07:09" loading="lazy"><figcaption>Screenshot at 01:07:09</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0349_01-07-22.png" alt="Screenshot at 01:07:22" loading="lazy"><figcaption>Screenshot at 01:07:22</figcaption></figure>
+<blockquote><p><strong>Key Rule:</strong> You do not abandon the larger narrative to take the substructure trade. The substructure trade is <em>contained within</em> the swing and must be consistent with the direction the narrative expects. If the substructure move conflicts with the higher-time-frame plan, skip it.</p></blockquote>
+<h2>Substructure Trades &amp; Demand Zone Entry</h2>
+<h3>Completing the Substructure Move</h3>
+<p>Once the <strong>substructure move</strong> is completed, the next logical entry is:</p>
+<ul>
+<li>Place a <strong>buy limit</strong> order on the <strong>demand zone</strong>.</li>
+<li>The <strong>impulsive swing structure move</strong> is then triggered, propelling price into new highs and producing another profitable trade.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Substructure trades should aim to <strong>fill only part of the range</strong>. As soon as the demand zone is reached, the resulting impulsive move to the upside is significant. Do not try to trade substructure moves too far—exit and shift focus to the <strong>overall substructure idea</strong>, which carries the highest confidence and probability.</p></blockquote>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0350_01-07-30.png" alt="Screenshot at 01:07:29" loading="lazy"><figcaption>Screenshot at 01:07:29</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0351_01-07-33.png" alt="Screenshot at 01:07:31" loading="lazy"><figcaption>Screenshot at 01:07:31</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0352_01-07-35.png" alt="Screenshot at 01:07:33" loading="lazy"><figcaption>Screenshot at 01:07:33</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0353_01-07-41.png" alt="Screenshot at 01:07:40" loading="lazy"><figcaption>Screenshot at 01:07:40</figcaption></figure>
+<h3>Short-Term Sells Within a Long-Term Buy Move</h3>
+<p>Not every piece of substructure creates an entry opportunity. Some price action (e.g., a strong upward move) may offer little chance to sell back down. However, most of the time you will find:</p>
+<table><thead><tr>
+<th>Action</th>
+<th>Context</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Short-term sell</strong></td>
+<td>Against the substructure pullback, targeting the next demand zone</td>
+</tr>
+<tr>
+<td><strong>Long-term buy</strong></td>
+<td>With the overall swing structure move, targeting new highs</td>
+</tr>
+<tr>
+<td><strong>Short-term sell</strong></td>
+<td>At the top of a substructure leg, before the next impulse</td>
+</tr>
+<tr>
+<td><strong>Long-term buy</strong></td>
+<td>At the bottom of a substructure leg, before the next impulse</td>
+</tr>
+</tbody></table>
+<p>The pattern repeats: <em>short-term sells on the way up, long-term buys on the way down</em>, all inside the larger swing structure move.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0354_01-07-59.png" alt="Screenshot at 01:07:57" loading="lazy"><figcaption>Screenshot at 01:07:57</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0355_01-08-05.png" alt="Screenshot at 01:08:03" loading="lazy"><figcaption>Screenshot at 01:08:03</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0356_01-08-14.png" alt="Screenshot at 01:08:12" loading="lazy"><figcaption>Screenshot at 01:08:12</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0357_01-08-18.png" alt="Screenshot at 01:08:16" loading="lazy"><figcaption>Screenshot at 01:08:16</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0358_01-08-21.png" alt="Screenshot at 01:08:20" loading="lazy"><figcaption>Screenshot at 01:08:20</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0359_01-08-23.png" alt="Screenshot at 01:08:21" loading="lazy"><figcaption>Screenshot at 01:08:21</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0360_01-08-30.png" alt="Screenshot at 01:08:29" loading="lazy"><figcaption>Screenshot at 01:08:29</figcaption></figure>
+<h3>The Demand-Floor Principle</h3>
+<blockquote><p><strong>Key Rule:</strong> Never push the market <strong>past</strong> an area of demand.</p></blockquote>
+<p>Practical approach:</p>
+<ol>
+<li><strong>Run price down</strong> only to the level where you expect buying to resume (the demand zone).</li>
+<li><strong>Buy at that zone</strong> rather than waiting for price to break through it.</li>
+<li>You may capture a <strong>small sell</strong> on the way down into the zone (i.e., sell the substructure pullback, then buy at the demand floor).</li>
+</ol>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0361_01-08-32.png" alt="Screenshot at 01:08:31" loading="lazy"><figcaption>Screenshot at 01:08:31</figcaption></figure>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0362_01-08-41.png" alt="Screenshot at 01:08:39" loading="lazy"><figcaption>Screenshot at 01:08:39</figcaption></figure>
+<hr>
+<h2>Course Closing</h2>
+<p>This is the final part (24 of 24) of the <strong>Master Market Structure in 68 Minutes</strong> course. The instructor references a free companion course and an academy for further strategy development.</p>
+<figure><img src="screenshots/master-market-structure-in-68-minutes-step-by-step-course/frame_0363_01-08-55.png" alt="Screenshot at 01:08:53" loading="lazy"><figcaption>Screenshot at 01:08:53</figcaption></figure>
+  </main>
+</body>
+</html>
