@@ -70,14 +70,20 @@ def parse_srt_timestamp(ts: str) -> float:
     return hours * 3600 + mins * 60 + secs + millis / 1000.0
 
 
-def run_cmd(cmd: list[str], capture: bool = False) -> subprocess.CompletedProcess[str]:
-    """Run a subprocess command and raise a clear error on failure."""
-    return subprocess.run(
-        cmd,
-        check=True,
-        text=True,
-        capture_output=capture,
-    )
+def run_cmd(cmd, capture=False):
+    try:
+        return subprocess.run(
+            cmd,
+            check=True,
+            text=True,
+            capture_output=capture,
+        )
+    except subprocess.CalledProcessError as e:
+        if e.stdout:
+            print("STDOUT:\n", e.stdout)
+        if e.stderr:
+            print("STDERR:\n", e.stderr)
+        raise
 
 
 def get_video_title(youtube_url: str, cookies_file: Path | None) -> str:
