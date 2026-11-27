@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn 42 Composition Techniques in 8 Minutes</title>
+  <style>
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-alt: #162032;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: #334155;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 1.5rem;
+}
+nav {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover { text-decoration: underline; }
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.5rem 4rem;
+}
+h1, h2, h3, h4 {
+  color: #f8fafc;
+  line-height: 1.3;
+  margin-top: 2rem;
+}
+h1 { font-size: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+h2 { font-size: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+h3 { font-size: 1.2rem; color: var(--accent); }
+a { color: var(--accent); }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.35rem 0; }
+hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+figure {
+  margin: 1.5rem 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td {
+  padding: 0.7rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+th {
+  background: var(--surface-alt);
+  color: #f8fafc;
+  font-weight: 600;
+}
+code {
+  background: var(--surface);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+pre {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+blockquote {
+  margin: 1.25rem 0;
+  padding: 0.6rem 1rem;
+  border-left: 4px solid var(--accent);
+  background: var(--surface);
+  border-radius: 0 6px 6px 0;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+.card h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+  color: var(--accent);
+  border: none;
+  padding: 0;
+}
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">All Notes</a> <a href="9-hours-price-action-course-the-only-technical-analysis-video-you-need-beginner-to-advanced-pro.html">9 HOURS Price Action COURSE! The ONLY Technical Analysis Video You Need (Beginner to Advanced PRO)</a> <a href="davinci-resolve-full-course-3-hours.html">DaVinci Resolve Full Course (3+ Hours)</a> <a href="learn-42-composition-techniques-in-8-minutes.html">Learn 42 Composition Techniques in 8 Minutes</a> <a href="master-liquidity-concepts-in-93-minutes-full-trading-course.html">MASTER Liquidity Concepts in 93 Minutes (Full Trading Course)</a> <a href="master-market-structure-in-68-minutes-step-by-step-course.html">Master Market Structure in 68 Minutes (Step-by-Step Course)</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Learn 42 Composition Techniques in 8 Minutes</h1>
+<p>Source: https://youtu.be/HBWYieo5RmU</p>
+<h2>Proportional &amp; Grid Systems</h2>
+<h3>Golden Ratio</h3>
+<ul>
+<li><strong>Definition:</strong> A proportion (approximately 1:1.618) first observed in natural forms—shells, plants, galaxies—where a subject placed at specific points along the ratio&#x27;s spiral creates a naturally balanced image.</li>
+<li><strong>Application:</strong> Divide the frame along the golden spiral; position the subject at one of the four intersection points of the spiral&#x27;s arcs.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0001_00-00-19.png" alt="Chart at 00:18" loading="lazy"><figcaption>Chart at 00:18</figcaption></figure>
+<h3>Rule of Thirds</h3>
+<ul>
+<li><strong>Definition:</strong> Dividing the image into <strong>three equal horizontal bands</strong> and <strong>three equal vertical bands</strong>, producing a 3 × 3 grid.</li>
+<li><strong>Key Placement Rule:</strong> Place the subject at one of the <strong>four intersection points</strong> (often called &quot;power points&quot;).</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Rule of thirds is the simplest entry point into compositional balance. When in doubt, anchor the subject on a grid intersection rather than the frame center.</p></blockquote>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0002_00-00-34.png" alt="Chart at 00:33" loading="lazy"><figcaption>Chart at 00:33</figcaption></figure>
+<h3>Golden Triangle</h3>
+<ul>
+<li><strong>Definition:</strong> A composition grid formed by two diagonals (from opposite corners) intersecting, creating four triangles.</li>
+<li><strong>Two Usage Modes:</strong></li>
+</ul>
+<ol>
+<li>Position the subject at one of the two <strong>intersection points</strong> of the diagonals.</li>
+<li>Align major elements along the <strong>diagonal lines</strong> themselves to guide the viewer&#x27;s eye.</li>
+</ol>
+<hr>
+<h2>Balance &amp; Arrangement</h2>
+<h3>Symmetry</h3>
+<ul>
+<li><strong>Definition:</strong> A mirror-image arrangement where left and right (or top and bottom) halves are equivalent.</li>
+<li><strong>Practical Technique:</strong> When no naturally symmetric subject is available, use <strong>reflection surfaces</strong> (water, glass, polished floors) to create a mirror effect.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0003_00-00-44.png" alt="Chart at 00:43" loading="lazy"><figcaption>Chart at 00:43</figcaption></figure>
+<h3>Asymmetry</h3>
+<ul>
+<li><strong>Definition:</strong> The deliberate absence of mirror symmetry while maintaining <strong>equal visual weight</strong> on either side of the frame.</li>
+<li><strong>Identification:</strong> Count or estimate the &quot;mass&quot; of elements on each side—color intensity, size, contrast, and detail all contribute to visual weight.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Asymmetry feels balanced when the <em>visual interest</em> (not the physical shape) is evenly distributed across the frame.</p></blockquote>
+<h3>Rule of Odds</h3>
+<ul>
+<li><strong>Definition:</strong> Using an <strong>odd number of subjects</strong> (3, 5, 7…) makes a composition feel more dynamic and organic.</li>
+<li><strong>Example:</strong> Three trees in a frame read as a natural grouping; adding a fourth creates an even, less pleasing pairing.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0004_00-01-05.png" alt="Chart at 01:04" loading="lazy"><figcaption>Chart at 01:04</figcaption></figure>
+<hr>
+<h2>Space &amp; Framing</h2>
+<h3>Fill the Frame</h3>
+<ul>
+<li><strong>Definition:</strong> Getting physically (or optically) <strong>closer to the subject</strong> so it occupies the majority of the image area, eliminating unnecessary surrounding clutter.</li>
+</ul>
+<h3>Negative Space</h3>
+<ul>
+<li><strong>Definition:</strong> The intentional <strong>absence of subject matter</strong> around a small subject. The opposite of &quot;fill the frame.&quot;</li>
+<li><strong>Common Uses:</strong></li>
+<li><strong>Scale:</strong> A tiny figure in a vast landscape.</li>
+<li><strong>Mood:</strong> Isolation, calm, or minimalism.</li>
+</ul>
+<h3>Rule of Space</h3>
+<ul>
+<li><strong>Definition:</strong> Leaving <strong>extra empty space</strong> in the direction the subject is facing, looking, or moving.</li>
+<li><strong>Application Steps:</strong></li>
+</ul>
+<ol>
+<li>Identify the subject&#x27;s gaze or direction of travel.</li>
+<li>Extend the frame <em>in that direction</em> so the subject is not &quot;crammed&quot; against the near edge.</li>
+</ol>
+<h3>Framing Within the Frame</h3>
+<ul>
+<li><strong>Definition:</strong> Using in-scene elements—<strong>trees, windows, archways, doorways, overhangs</strong>—as a natural border around the subject.</li>
+<li><strong>Effect:</strong> Adds depth layers and directs attention inward.</li>
+</ul>
+<hr>
+<h2>Lines &amp; Direction</h2>
+<h3>Leading Lines</h3>
+<ul>
+<li><strong>Definition:</strong> Naturally occurring lines in the scene (roads, fences, railings, rivers) that <strong>direct the viewer&#x27;s eye toward the subject</strong>.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0005_00-02-21.png" alt="Chart at 02:20" loading="lazy"><figcaption>Chart at 02:20</figcaption></figure>
+<h3>Implied Lines</h3>
+<ul>
+<li><strong>Definition:</strong> Lines that are <strong>not physically drawn</strong> but suggested by the spatial arrangement of elements (e.g., a row of posts with gaps between them, or a sequence of objects that the eye connects).</li>
+</ul>
+<h3>Converging Lines</h3>
+<ul>
+<li><strong>Definition:</strong> Multiple lines that <strong>narrow toward a vanishing point</strong> (often the horizon or infinity).</li>
+<li><strong>Key Insight:</strong> They do <em>not</em> need to lead to a specific subject. A railway track receding into the distance creates <strong>depth and a sense of journey</strong> on its own.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0006_00-02-37.png" alt="Chart at 02:36" loading="lazy"><figcaption>Chart at 02:36</figcaption></figure>
+<h3>Diagonal, Horizontal &amp; Vertical Lines – Comparison</h3>
+<table><thead><tr>
+<th>Line Orientation</th>
+<th>Emotional / Visual Effect</th>
+<th>Typical Use</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Diagonal</strong> (lines pointing same direction)</td>
+<td>Movement, energy</td>
+<td>Sports, action</td>
+</tr>
+<tr>
+<td><strong>Diagonal</strong> (lines opposing / crossing)</td>
+<td>Tension, conflict</td>
+<td>Dramatic portraits, abstracts</td>
+</tr>
+<tr>
+<td><strong>Horizontal</strong></td>
+<td>Stability, calm, peace</td>
+<td>Landscapes, seas, horizons</td>
+</tr>
+<tr>
+<td><strong>Vertical</strong></td>
+<td>Strength, power, grandeur</td>
+<td>Architecture, trees, standing subjects</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Curves &amp; Shapes</h2>
+<h3>S-Curves and C-Curves</h3>
+<ul>
+<li><strong>S-curve:</strong> A line or form that <strong>winds through the frame in an &quot;S&quot; shape</strong>, creating elegance, flow, and a sense of movement from one corner to the opposite.</li>
+<li><strong>C-curve:</strong> A <strong>gentle arc</strong> (half-circle) that lends harmony, softness, and a natural rounding to the composition.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0007_00-03-08.png" alt="Chart at 03:07" loading="lazy"><figcaption>Chart at 03:07</figcaption></figure>
+<h3>Geometric Shapes</h3>
+<ul>
+<li><strong>Definition:</strong> Deliberate use of recognizable shapes—<strong>triangles, circles, rectangles/squares</strong>—as structural anchors in the frame.</li>
+</ul>
+<table><thead><tr>
+<th>Shape</th>
+<th>Visual Impression</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Triangle</strong></td>
+<td>Stability (upward) or tension (inverted)</td>
+</tr>
+<tr>
+<td><strong>Circle / Curve</strong></td>
+<td>Harmony, wholeness, softness</td>
+</tr>
+<tr>
+<td><strong>Rectangle / Square</strong></td>
+<td>Order, geometry, structure</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Perspective &amp; Depth</h2>
+<h3>Point of View (Shooting Angle)</h3>
+<ul>
+<li><strong>Definition:</strong> The vertical angle at which the camera captures the subject.</li>
+</ul>
+<table><thead><tr>
+<th>Angle</th>
+<th>Effect</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>From above (high angle)</strong></td>
+<td>Subject appears small, vulnerable, diminished</td>
+</tr>
+<tr>
+<td><strong>From below (low angle)</strong></td>
+<td>Subject appears huge, powerful, dominant</td>
+</tr>
+<tr>
+<td><strong>Eye level</strong></td>
+<td>Most natural; direct emotional connection with the viewer</td>
+</tr>
+</tbody></table>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0008_00-03-36.png" alt="Chart at 03:35" loading="lazy"><figcaption>Chart at 03:35</figcaption></figure>
+<h3>Foreground / Middle / Background</h3>
+<ul>
+<li><strong>Definition:</strong> Dividing the scene into <strong>three depth planes</strong> and including elements in each layer.</li>
+<li><strong>Effect:</strong> Adds three-dimensionality; a flat single-plane image looks like a snapshot, while three planes look like a scene you can step into.</li>
+</ul>
+<h3>Overlapping Elements</h3>
+<ul>
+<li><strong>Definition:</strong> Two or more objects <strong>partially occluding</strong> one another, which the brain reads as a depth cue.</li>
+<li><strong>Application:</strong> Position a foreground object so it partially covers the mid-ground subject.</li>
+</ul>
+<h3>Scale Contrast</h3>
+<ul>
+<li><strong>Definition:</strong> Placing a <strong>very small element next to a very large one</strong> to emphasize both.</li>
+<li><strong>Example:</strong> A person standing next to a massive cliff or a tiny bird against a giant building.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0009_00-04-12.png" alt="Chart at 04:11" loading="lazy"><figcaption>Chart at 04:11</figcaption></figure>
+<h3>Leading Foreground Interest</h3>
+<ul>
+<li><strong>Definition:</strong> An <strong>object, texture, or pattern placed at the very front</strong> of the frame that the eye encounters first, pulling the viewer <em>into</em> the image toward the main subject.</li>
+<li><strong>Contrast with Leading Lines:</strong> Lines use geometry; foreground interest uses a discrete, eye-catching object (a flower, a sign, a textured rock).</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0010_00-04-18.png" alt="Chart at 04:17" loading="lazy"><figcaption>Chart at 04:17</figcaption></figure>
+<hr>
+<h2>Portrait-Specific Technique</h2>
+<h3>Center-Eye Dominance</h3>
+<ul>
+<li><strong>Definition:</strong> When photographing a person <strong>close-up</strong> and one eye is noticeably nearer to the camera (due to head angle), place that <strong>closer eye at the exact center</strong> of the frame.</li>
+<li><strong>Effect:</strong> Creates balance and a stronger direct gaze connection with the viewer.</li>
+<li><strong>Common Trap:</strong> Placing the <em>farther</em> eye in the center, which makes the face look tilted or off-balance.</li>
+</ul>
+<hr>
+<h2>Quick-Reference Summary (Part 1 Techniques)</h2>
+<table><thead><tr>
+<th>#</th>
+<th>Technique</th>
+<th>Core Idea</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>Golden Ratio</td>
+<td>Subject on the 1:1.618 spiral intersections</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Rule of Thirds</td>
+<td>Subject on 3 × 3 grid intersections</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Symmetry</td>
+<td>Mirror-image balance (use reflections)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Asymmetry</td>
+<td>Uneven shape, equal visual weight</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Rule of Odds</td>
+<td>Odd number of subjects → dynamic feel</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Fill the Frame</td>
+<td>Eliminate clutter; get closer</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Negative Space</td>
+<td>Intentional emptiness for scale / mood</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Rule of Space</td>
+<td>Leave room in the direction of gaze / motion</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Framing within the Frame</td>
+<td>In-scene borders (arch, window, trees)</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Golden Triangle</td>
+<td>Diagonal-grid intersections or alignment</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Center-Eye Dominance</td>
+<td>Closer eye at frame center in tight portraits</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Leading Lines</td>
+<td>Natural lines guide eye to subject</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Implied Lines</td>
+<td>Eye connects spatially arranged elements</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Converging Lines</td>
+<td>Vanishing-point lines for depth / journey</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Diagonal Lines</td>
+<td>Movement or tension</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Horizontal Lines</td>
+<td>Calm, stability</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Vertical Lines</td>
+<td>Strength, power</td>
+</tr>
+<tr>
+<td>18</td>
+<td>S / C Curves</td>
+<td>Flow, elegance, harmony</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Geometric Shapes</td>
+<td>Triangles, circles, rectangles for structure</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Point of View</td>
+<td>High / low / eye-level angle</td>
+</tr>
+<tr>
+<td>21</td>
+<td>FG / Mid / BG</td>
+<td>Three depth planes</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Overlapping Elements</td>
+<td>Partial occlusion → depth</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Scale Contrast</td>
+<td>Tiny vs. large in same frame</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Leading Foreground Interest</td>
+<td>Front object pulls eye inward</td>
+</tr>
+</tbody></table>
+<h2>Visual Balance</h2>
+<p><strong>Visual balance</strong> is the even distribution of visual weight across the frame. A large, dominant element on one side does <em>not</em> require a mirror-image element on the other; instead, several strategies can counteract it:</p>
+<ul>
+<li><strong>Multiple smaller elements</strong> on the opposite side accumulate weight collectively.</li>
+<li><strong>Brightness &amp; saturation:</strong> Bright or highly saturated areas feel visually heavier. A small bright patch can balance a large dark one.</li>
+<li><strong>Detail density:</strong> A busy, textured region carries more weight than a smooth, plain region of the same size.</li>
+<li><strong>Edge proximity:</strong> Elements near the frame&#x27;s edge feel heavier than identical elements placed near the center. A sliver of tree at the edge can offset a central subject.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Balance is about <em>perceived</em> weight, not physical size. Adjust via brightness, detail, saturation, and position until the frame feels stable.</p></blockquote>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0011_00-04-31.png" alt="Chart at 04:30" loading="lazy"><figcaption>Chart at 04:30</figcaption></figure>
+<hr>
+<h2>Repetition &amp; Breaking the Pattern</h2>
+<p><strong>Repetition</strong> is the deliberate reuse of shapes, colors, or patterns throughout the composition. It establishes <strong>visual rhythm</strong>, making the image feel cohesive and ordered.</p>
+<p><strong>Breaking the pattern</strong> (also called <em>interruption</em>) is the companion technique: within a repeated sequence, one element is deliberately different (size, color, orientation). The anomaly instantly anchors the viewer&#x27;s attention.</p>
+<ul>
+<li>Use repetition to build calm, rhythmic structure.</li>
+<li>Introduce a single break to create a focal point without adding clutter.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0012_00-05-03.png" alt="Chart at 05:02" loading="lazy"><figcaption>Chart at 05:02</figcaption></figure>
+<hr>
+<h2>Flow, Visual Path &amp; Dynamic Tension</h2>
+<h3>Flow / Visual Path</h3>
+<p><strong>Visual path</strong> is the route the viewer&#x27;s eye naturally travels through the image. Unlike a single leading line, a visual path can be constructed from:</p>
+<ul>
+<li><strong>Implied lines</strong> (gaze direction, road edges, architectural corners)</li>
+<li><strong>Repetition</strong> of elements at intervals</li>
+<li><strong>Foreground interest</strong> that pulls the eye inward before releasing it to the background</li>
+</ul>
+<p>The goal is to choreograph <em>where</em> and <em>in what order</em> the eye moves.</p>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0013_00-05-24.png" alt="Chart at 05:23" loading="lazy"><figcaption>Chart at 05:23</figcaption></figure>
+<h3>Dynamic Tension</h3>
+<p><strong>Dynamic tension</strong> is the feeling of energy, unease, or instability in a frame. It arises when compositional elements <em>push against</em> one another. Three primary generators:</p>
+<ol>
+<li><strong>Opposing diagonals</strong> – Diagonal lines that point in different directions create directional conflict.</li>
+<li><strong>Violating the rule of space</strong> – A subject with no room to look or move into (e.g., a figure facing the edge of the frame with no negative space ahead) produces psychological discomfort.</li>
+<li><strong>Near-collision shapes</strong> – Two forms positioned so close they appear about to touch or overlap generate suspense.</li>
+</ol>
+<blockquote><p><strong>Key Rule:</strong> Tension is a <em>tool</em>, not a default. Use it deliberately when you want the viewer to feel agitation, urgency, or anticipation.</p></blockquote>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0014_00-05-41.png" alt="Chart at 05:40" loading="lazy"><figcaption>Chart at 05:40</figcaption></figure>
+<hr>
+<h2>Light &amp; Shadow Techniques</h2>
+<h3>Chiaroscuro</h3>
+<p><strong>Chiaroscuro</strong> is the use of strong, deliberate contrast between light and dark areas. Placing a bright zone directly adjacent to a deep shadow creates:</p>
+<ul>
+<li>A sense of <strong>three-dimensional depth</strong></li>
+<li><strong>Drama</strong> and emotional intensity</li>
+</ul>
+<p>The technique originates in painting (Caravaggio, Rembrandt) and translates directly to photography through backlighting, hard directional light, or selective exposure.</p>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0015_00-06-08.png" alt="Chart at 06:07" loading="lazy"><figcaption>Chart at 06:07</figcaption></figure>
+<h3>High Key vs. Low Key</h3>
+<table><thead><tr>
+<th>Feature</th>
+<th><strong>High Key</strong></th>
+<th><strong>Low Key</strong></th>
+</tr></thead><tbody>
+<tr>
+<td>Overall brightness</td>
+<td>Very bright; minimal shadows</td>
+<td>Very dark; limited bright areas</td>
+</tr>
+<tr>
+<td>Mood</td>
+<td>Clean, cheerful, optimistic</td>
+<td>Dramatic, mysterious, somber</td>
+</tr>
+<tr>
+<td>Contrast focus</td>
+<td>Low global contrast; light dominates</td>
+<td>High local contrast; dark dominates</td>
+</tr>
+<tr>
+<td>Relationship to chiaroscuro</td>
+<td>Distinct technique – emphasis is on <em>overall</em> brightness, not extreme L/D contrast</td>
+<td>Distinct technique – emphasis is on <em>overall</em> darkness</td>
+</tr>
+</tbody></table>
+<blockquote><p><strong>Key Rule:</strong> High-key and low-key differ from chiaroscuro in intent. Chiaroscuro is about the <em>juxtaposition</em> of light and shadow; high/low key is about the <em>dominance</em> of one tonal range.</p></blockquote>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0016_00-06-15.png" alt="Chart at 06:14" loading="lazy"><figcaption>Chart at 06:14</figcaption></figure>
+<h3>Silhouette</h3>
+<p>A <strong>silhouette</strong> is produced when the primary light source sits <em>behind</em> the subject, rendering the subject as a near-black shape against a bright background.</p>
+<ul>
+<li>The subject&#x27;s internal detail is lost; only its <strong>outline and form</strong> remain.</li>
+<li>Works best with strong, simple shapes and a luminous, uncluttered background.</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0017_00-06-38.png" alt="Chart at 06:37" loading="lazy"><figcaption>Chart at 06:37</figcaption></figure>
+<hr>
+<h2>Color Composition Techniques</h2>
+<h3>Color-Wheel Relationships</h3>
+<table><thead><tr>
+<th>Scheme</th>
+<th>Definition</th>
+<th>Effect</th>
+<th>Example</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Complementary</strong></td>
+<td>Two colors directly opposite on the RYB wheel</td>
+<td>High energy, maximum contrast, visual excitement</td>
+<td>Green ↔ Red; Blue ↔ Orange</td>
+</tr>
+<tr>
+<td><strong>Analogous</strong></td>
+<td>Colors adjacent on the wheel</td>
+<td>Cohesive, harmonious, calm</td>
+<td>Yellow → Yellow-Green → Green</td>
+</tr>
+<tr>
+<td><strong>Triadic</strong></td>
+<td>Three colors evenly spaced (120° apart)</td>
+<td>Vibrant yet balanced</td>
+<td>Blue, Red, Yellow</td>
+</tr>
+</tbody></table>
+<h3>Warm vs. Cool Colors</h3>
+<ul>
+<li><strong>Cool colors</strong> (blue, green, purple) read as calm, distant, receding.</li>
+<li><strong>Warm colors</strong> (red, orange, yellow) read as inviting, energetic, advancing.</li>
+<li>Combining both in one frame exploits the natural temperature contrast to create depth and emotional range.</li>
+</ul>
+<h3>Color Dominance &amp; Monochrome</h3>
+<ul>
+<li><strong>Color dominance:</strong> One hue is allowed to occupy most of the frame while small accents of other colors may still appear.</li>
+<li><strong>Monochrome composition:</strong> The extreme of dominance—<em>100 %</em> of the image is a single hue (or its tints/shades). The viewer&#x27;s attention shifts to <strong>shape, texture, and light</strong> rather than color variation.</li>
+</ul>
+<h3>Pop of Color</h3>
+<p><strong>Pop of color</strong> isolates a single saturated or bright element within an otherwise neutral, muted, or desaturated frame. The stark difference makes the accent &quot;jump out&quot; and become the instant focal point.</p>
+<blockquote><p><strong>Key Rule:</strong> The muted field must be large enough (typically 80 %+ of the frame) for the single color to register as a deliberate accent rather than just another hue.</p></blockquote>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0018_00-07-35.png" alt="Chart at 07:34" loading="lazy"><figcaption>Chart at 07:34</figcaption></figure>
+<hr>
+<h2>Conceptual &amp; Emotional Composition</h2>
+<h3>Juxtaposition</h3>
+<p><strong>Juxtaposition</strong> places two <em>opposite</em> or <em>contrasting</em> concepts side by side to highlight the difference. The contrast need not be size-based; it can be:</p>
+<ul>
+<li>New vs. Old</li>
+<li>Rich vs. Poor</li>
+<li>Modern vs. Traditional</li>
+<li>Organic vs. Industrial</li>
+</ul>
+<p>The viewer&#x27;s eye is forced to compare, making both elements more memorable.</p>
+<h3>Storytelling Composition</h3>
+<p><strong>Storytelling composition</strong> arranges elements so the image <em>implies a narrative</em>—a &quot;before,&quot; &quot;during,&quot; or &quot;after&quot; is readable from a single still frame. Look for:</p>
+<ul>
+<li>A clear <strong>subject performing an action</strong> or caught mid-movement</li>
+<li><strong>Contextual clues</strong> (props, environment, other figures) that suggest cause or consequence</li>
+<li>A <strong>visual sequence</strong> (left-to-right reading order) that the eye follows like a story</li>
+</ul>
+<figure><img src="screenshots/learn-42-composition-techniques-in-8-minutes/frame_0019_00-08-25.png" alt="Chart at 08:24" loading="lazy"><figcaption>Chart at 08:24</figcaption></figure>
+<h3>Minimalism</h3>
+<p><strong>Minimalism</strong> strips the composition to a few essential elements and removes everything that does not serve the story or visual impact.</p>
+<ul>
+<li>Fewer elements → greater emphasis on each remaining one.</li>
+<li>Relies on <strong>negative space</strong>, clean lines, and a single point of interest.</li>
+<li>The viewer&#x27;s mind fills in the gaps, making the image more engaging.</li>
+</ul>
+<blockquote><p><strong>Key Rule:</strong> Minimalism is not &quot;empty.&quot; Every remaining element must earn its place. If an object does not reinforce the subject, texture, or mood, it goes.</p></blockquote>
+  </main>
+</body>
+</html>
