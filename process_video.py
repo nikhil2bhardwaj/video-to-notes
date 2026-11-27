@@ -137,6 +137,8 @@ def download_video_and_subs(
     cmd = [
         "yt-dlp",
         "--no-playlist",
+        "--sleep-requests", "1.5",
+        "--sleep-subtitles", "5",
         "--remote-components",
         "ejs:github",
         "-f",
