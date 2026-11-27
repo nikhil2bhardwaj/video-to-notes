@@ -4,12 +4,16 @@ on:
   workflow_dispatch:
     inputs:
       youtube_url:
-        description: "YouTube video URL"
+        description: "YouTube URL(s) (separate multiple URLs with spaces or commas)"
         required: true
         type: string
 
 permissions:
   contents: write
+
+concurrency:
+  group: youtube-notes-queue
+  cancel-in-progress: false
 
 jobs:
   process-video:
