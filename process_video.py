@@ -347,7 +347,7 @@ def center_crop_phash(image_path: Path) -> imagehash.ImageHash:
 
 
 def extract_frame_at(video_path: Path, capture_ts: float, out_path: Path) -> bool:
-    """Capture a single PNG frame at capture_ts using ffmpeg (-ss before -i)."""
+    """Capture a single JPEG frame at capture_ts using ffmpeg (-ss before -i)."""
     cmd = [
         "ffmpeg",
         "-y",
@@ -359,6 +359,8 @@ def extract_frame_at(video_path: Path, capture_ts: float, out_path: Path) -> boo
         str(video_path),
         "-frames:v",
         "1",
+        "-q:v",
+        "4",
         str(out_path),
     ]
     result = subprocess.run(cmd, capture_output=True, text=True)
@@ -375,7 +377,7 @@ def populate_screenshots_from_markers(
     screenshots_dir = Path("screenshots") / video_slug
     screenshots_dir.mkdir(parents=True, exist_ok=True)
 
-    temp_frame = temp_dir / "probe_frame.png"
+    temp_frame = temp_dir / "probe_frame.jpg"
     last_hash: imagehash.ImageHash | None = None
     saved_count = 0
 
@@ -398,7 +400,7 @@ def populate_screenshots_from_markers(
 
         saved_count += 1
         last_hash = current_hash
-        frame_name = f"frame_{saved_count:04d}_{format_filename_ts(capture_ts)}.png"
+        frame_name = f"frame_{saved_count:04d}_{format_filename_ts(capture_ts)}.jpg"
         dest_path = screenshots_dir / frame_name
         temp_frame.replace(dest_path)
         return f"![Chart at {raw_ts}](screenshots/{video_slug}/{frame_name})"
