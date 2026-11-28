@@ -44,8 +44,8 @@ jobs:
       - name: Process YouTube video
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: "https://router.bynara.id/v1"
-          LLM_MODEL: "agnes-2.5-flash"
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_BASE_MODEL }}
           YOUTUBE_URL: ${{ inputs.youtube_url }}
           YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
         run: |
