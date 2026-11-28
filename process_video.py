@@ -29,8 +29,8 @@ from PIL import Image
 
 FRAME_OFFSET_SECONDS = 1.5
 PHASH_THRESHOLD = 8
-DEFAULT_LLM_BASE_URL = "https://router.bynara.id/v1"
-DEFAULT_LLM_MODEL = "agnes-2.5-flash"
+DEFAULT_LLM_BASE_URL = os.getenv("LLM_BASE_URL")
+DEFAULT_LLM_MODEL = os.getenv("LLM_BASE_MODEL")
 
 SCREENSHOT_MARKER_RE = re.compile(
     r"\[SCREENSHOT:\s*(\d{1,2}:\d{2}(?::\d{2})?)\]",
