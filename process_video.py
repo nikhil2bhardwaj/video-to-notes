@@ -249,15 +249,70 @@ def write_raw_markdown(
     return content
 
 
+def merge_captions_into_paragraphs(
+    entries: list[CaptionEntry],
+    window_seconds: float = 35.0,
+) -> list[CaptionEntry]:
+    """Merge consecutive short captions into ~35s paragraphs to cut timestamp token overhead."""
+    if not entries:
+        return []
+
+    merged: list[CaptionEntry] = []
+    group_start = entries[0].start_seconds
+    group_label = entries[0].timestamp_label
+    group_texts: list[str] = [entries[0].text]
+
+    for entry in entries[1:]:
+        if entry.start_seconds - group_start < window_seconds:
+            group_texts.append(entry.text)
+        else:
+            merged.append(
+                CaptionEntry(
+                    start_seconds=group_start,
+                    timestamp_label=group_label,
+                    text=" ".join(group_texts),
+                )
+            )
+            group_start = entry.start_seconds
+            group_label = entry.timestamp_label
+            group_texts = [entry.text]
+
+    merged.append(
+        CaptionEntry(
+            start_seconds=group_start,
+            timestamp_label=group_label,
+            text=" ".join(group_texts),
+        )
+    )
+    return merged
+
+
 def build_transcript_chunks(
     entries: list[CaptionEntry],
-    max_entries_per_chunk: int = 120,
+    max_chars: int = 9000,
+    paragraph_window_seconds: float = 35.0,
 ) -> list[str]:
-    """Group timestamped caption entries into readable chunks for LLM analysis."""
+    """Merge captions into paragraphs and group them into character-bounded chunks."""
+    paragraphs = merge_captions_into_paragraphs(
+        entries, window_seconds=paragraph_window_seconds
+    )
     chunks: list[str] = []
-    for i in range(0, len(entries), max_entries_per_chunk):
-        batch = entries[i : i + max_entries_per_chunk]
-        chunks.append("\n".join(f"[{e.timestamp_label}] {e.text}" for e in batch))
+    current_lines: list[str] = []
+    current_len = 0
+
+    for entry in paragraphs:
+        line = f"[{entry.timestamp_label}] {entry.text}"
+        line_len = len(line) + (1 if current_lines else 0)
+        if current_lines and current_len + line_len > max_chars:
+            chunks.append("\n".join(current_lines))
+            current_lines = [line]
+            current_len = len(line)
+        else:
+            current_lines.append(line)
+            current_len += line_len
+
+    if current_lines:
+        chunks.append("\n".join(current_lines))
     return chunks
 
 
@@ -272,9 +327,11 @@ def generate_notes_with_markers(
     model_name = os.getenv("LLM_MODEL", DEFAULT_LLM_MODEL)
     client = OpenAI(api_key=api_key.strip(), base_url=base_url)
 
-    chunks = build_transcript_chunks(entries, max_entries_per_chunk=120)
+    chunks = build_transcript_chunks(entries, max_chars=9000)
     total_chunks = len(chunks)
     polished_parts: list[str] = []
+    min_request_interval = 8.0
+    last_request_start: float | None = None
 
     system_prompt = (
         "You are an expert financial educator and textbook author. "
@@ -297,18 +354,25 @@ def generate_notes_with_markers(
             "3. **Actionable trading breakdown:** For any setup, pattern, or mistake discussed, "
             "clearly separate Concept, Identification Criteria, Execution (Entry / Stop Loss / Target), "
             "and Common Traps.\n"
-            "4. **Select key visual moments:** Wherever the speaker is demonstrating a chart, diagram, "
-            "or real market example that a student needs to see, insert a marker on its own line in "
-            "this EXACT format:\n"
+            "4. **Select key visual moments:** Only where the speaker is demonstrating a new chart, "
+            "diagram, or real market example that a student needs to see, insert a marker on its own "
+            "line in this EXACT format:\n"
             "   `[SCREENSHOT: MM:SS]` (or `[SCREENSHOT: HH:MM:SS]` if >= 1 hour)\n"
-            "   Include roughly 3 to 8 well-chosen `[SCREENSHOT: ...]` markers in this part, using "
+            "   Include roughly 3 to 6 well-chosen `[SCREENSHOT: ...]` markers in this part, using "
             "the exact timestamps from the transcript where the visual is shown.\n"
             "5. Do NOT output the main `# Course Title` H1 heading—start directly with `##` sections.\n\n"
             "TIMESTAMPED TRANSCRIPT:\n\n"
             f"{chunk}"
         )
 
-        for attempt in range(3):
+        max_attempts = 5
+        for attempt in range(max_attempts):
+            if last_request_start is not None:
+                elapsed = time.monotonic() - last_request_start
+                if elapsed < min_request_interval:
+                    time.sleep(min_request_interval - elapsed)
+            last_request_start = time.monotonic()
+
             try:
                 response = client.chat.completions.create(
                     model=model_name,
@@ -321,14 +385,13 @@ def generate_notes_with_markers(
                 if not content:
                     raise RuntimeError("LLM returned empty content.")
                 polished_parts.append(content)
-                if idx < total_chunks:
-                    time.sleep(10)
                 break
             except Exception as e:
                 print(f"LLM ERROR (chunk {idx}/{total_chunks}, attempt {attempt + 1}): {e}")
-                if attempt == 2:
+                if attempt == max_attempts - 1:
                     raise
-                time.sleep(20)
+                backoff = min(60, 15 * (2**attempt))
+                time.sleep(backoff)
 
     header = f"# {title}\n\nSource: {youtube_url}"
     return header + "\n\n" + "\n\n".join(polished_parts) + "\n"
